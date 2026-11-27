@@ -367,3 +367,68 @@ The essay's closing line was already logged as pl-137 from the LinkedIn summary.
 
 ### Resolutions
 None due. pl-012 and pl-058 remain past due and unresolved.
+
+## Daily intake — 18 Nov 2026 (Australia/Sydney)
+
+Appended only. Prior SHA-256 `05a5e3d55dac7f703459adb0df0b0d8fddf781c9869f9f08960d71f138bb8618` (167 lines). New SHA-256 `189c5cef06b5bd483d761f4c2227534c3b524c709731a0b46197a9d6255da3a3` (172 lines). Batch file `batches/batch-2026-11-18.json`. OpenTimestamps submitted 18 Nov 2026 about 8:06am Sydney; Bitcoin attestation pending. 17 Nov proof (05a5e3d5…) is Bitcoin-confirmed (blocks 976187/976193/976209).
+
+### Searched
+- Substack RSS: no new essay since 'The Era of Judgment' (16 Nov).
+- X @ctindale posts and replies, 17 Nov 2026 8:00am to 18 Nov 8:04am Sydney (7 posts, retweets excluded).
+- Interviews: none new found.
+
+### New lines (pl-164 to pl-168)
+- pl-164 (X): COP31 carbon-removal machines "at a scale so large they literally can’t be built". Restates pl-080, which carries the scored test; unscorable here.
+- pl-165 (X): Stephen Miller "If he keeps performing like this he has a run nobody predicted". Conditional, unscorable.
+- pl-166 (X reply): "imagine how angry they’ll be when he runs". Inferred 0.90 from 'when he runs'; ledger fixed the line: Miller declares or files for, or is nominated to, any elected US office by 7 Nov 2028; queued.
+- pl-167 (X reply): "The system we have is going to implode, and I don’t mean US system I mean the entire system." Unscorable.
+- pl-168 (X reply): Miller "going to get really really insufferable ... wait till they get into this coming civil war". Unscorable.
+
+Not logged: copper "projected to fall a quarter short of demand by 2035" (a projection he cites); 'The climate models don’t even approximate our situation'; the AI gurus post; a COP31 tag post. None is his own forecast.
+
+### Resolutions
+None due. Next dated open call pl-071 on 30 Nov 2026.
+
+## Daily intake — 19 Nov 2026 (Australia/Sydney)
+
+Appended only. Prior SHA-256 `189c5cef06b5bd483d761f4c2227534c3b524c709731a0b46197a9d6255da3a3` (172 lines). New SHA-256 `9d4e1202fd274516b291ed2099d57b4f9e7b73ff17b0239ad103b1cab9ad6531` (175 lines). Batch file `batches/batch-2026-11-19.json`. OpenTimestamps submitted 19 Nov 2026 about 8:06am Sydney; Bitcoin attestation pending. 18 Nov proof (189c5cef…) is Bitcoin-confirmed (blocks 976325/976330/976355).
+
+### Searched
+- Substack archive: no new essay since 'The Era of Judgment' (16 Nov).
+- X @ctindale posts and replies, 18 Nov 8:04am to 19 Nov 8:05am Sydney (4 posts, retweets excluded).
+- Interviews: none new found.
+
+### New lines (pl-169 to pl-171)
+- pl-169 (X reply): "That’s another essay out in a few days" (on why passive investing is hard to beat). Inferred 0.90; 'a few days' fixed as seven days from the post, as for pl-104 and pl-105; resolves 25 Nov 2026 against his Substack archive; queued.
+- pl-170 (X reply): "Passive is hard to beat because it has its own automated causal loop . The only thing that can break that is demographics or war". Unscorable.
+- pl-171 (X reply): "It’s going to be ironic when we realise that the limiting factor in AI expansion is supply of skilled human operators". Unscorable.
+
+Not logged: 'Everything was better in the 70s' (no forecast); the singularity post promoting 'The Era of Judgment' (already logged).
+
+### Resolutions
+None due. pl-012 and pl-058 remain past due and unresolved. Next dated open calls: pl-169 on 25 Nov 2026, pl-071 on 30 Nov 2026.
+
+## Daily intake — 20 Nov 2026 (Australia/Sydney)
+
+Appended only. Prior SHA-256 `9d4e1202fd274516b291ed2099d57b4f9e7b73ff17b0239ad103b1cab9ad6531` (175 lines). New SHA-256 `435f3cc0c3059b3790d8c33070ba0eb33ee82c5755229c85b71fe6f77b8c86a9` (185 lines). Batch file `batches/batch-2026-11-20.json`. OpenTimestamps submitted 20 Nov 2026 about 8:03am Sydney; Bitcoin attestation pending. 19 Nov proof (9d4e1202…) is Bitcoin-confirmed (blocks 976487/976488/976511/976535).
+
+### Searched
+- Substack: three essays of 19 Nov 2026 UTC, full text including footnotes from the RSS feed: 'The First Shot of the Cold Civil War', 'Climate Ponzi: COP31’s draft orders a US$14.8 trillion build that the world can’t finish or afford by 2030', 'The Adventures of Buckle Up Judy Shelton and the Tale of the Golden Solidus'.
+- X @ctindale posts and replies, 18 Nov 21:05 UTC to 19 Nov 06:52 UTC (7). None logged: gate-locking joke reply; frontier-company new-hire share of young people fell from the high-20s% to 4-5% in six months (an observation); 'can't fix 40-50 years of bad diet' paradox; generational reply; two bare link posts; Shelton essay promo.
+- Interviews: none new found.
+
+### New lines (pl-172 to pl-180)
+- pl-172 (First Shot): "If he is confirmed, the decision is his, and that suit never comes." Conditional on Ueland's confirmation as comptroller general; inferred 0.90; window his tenure, capped 31 Dec 2041; YES if no comptroller general suit under 2 U.S.C. 687 over withholdings made while he was OMB deputy; queued.
+- pl-173 (First Shot): "Vought’s office will set the same dates at the next deadline for expiring money, 30 September 2027 ..." Unscorable restatement of pl-136/pl-138.
+- pl-174 (First Shot): "Unless Congress writes release dates and a ban on late-year cancellations into law before 30 September 2027, and gets that law past the president’s veto, the White House decides which of Congress’s appropriations take effect." Unscorable restatement of pl-137.
+- pl-175 (Climate Ponzi): title and "The order cannot be filled ..." Composite; unscorable (checkable pieces in pl-176, pl-178).
+- pl-176 (Climate Ponzi): "Tripling renewables by 2030 is impossible: it needs nine record building years in five". Inferred 0.90; resolves 31 Jul 2031; YES if IRENA end-2030 world renewable capacity < 11,174 GW; queued. IEA main-case point forecast (9,530 GW, 'fall short') agrees but gives no probability, so no consensus probability recorded.
+- pl-177 (Climate Ponzi): the grid "cannot be finished by 2030". Unscorable (no grid-km tally).
+- pl-178 (Climate Ponzi): "the world cannot find, test and license 570 sites by then" (mid-2028). Inferred 0.90; resolves 31 Dec 2028; YES if fewer than 570 CO2 storage sites hold a licence or permit to inject at 30 Jun 2028; queued.
+- pl-179 (Climate Ponzi): "The plan cannot be delivered: the world’s mines cannot supply its metal by 2030". Unscorable.
+- pl-180 (Buckle Up Judy): Shelton's 'buckle up' "signals that a major move is already underway" and "the change she has argued for since 2012 is coming". Unscorable restatement of pl-109/pl-110.
+
+### Resolutions
+- pl-012 resolved TRUE (superseding line). World Bank Pink Sheet fertilizer index (Nov 2026 workbook): Jan-Jun 2026 = 136.1, 145.0, 183.0, 208.7, 199.7, 156.1; H1 average 171.4, +22.0% on the Jan-Feb baseline (+18.2% on February alone, +25.9% on January alone), so >=15% on any reading. Direction right, timing right, magnitude close (just above his 15-20% band on the Jan-Feb baseline), mechanism his reason (Hormuz leg). Inferred 0.70, Brier 0.09.
+- pl-058 stays past due and unresolved: no published full delivered-cost model found; absence from the archive check is not proof it was never published.
+- Next dated open calls: pl-169 on 25 Nov 2026, pl-071 on 30 Nov 2026.

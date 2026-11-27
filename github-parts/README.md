@@ -29,3 +29,5 @@ Daily intake 18 Oct 2026 added `ledger-19.jsonl` (pl-086 to pl-091). SHA-256 of 
 Daily intake 19 Oct 2026 added `ledger-20.jsonl` (pl-092 to pl-093). SHA-256 of ledger-01..20: `ad85f1438a6e870028bac5a807053516fba19bba52ebe76f468636c2f5791005`. Proof: `batches/ledger-2026-10-19.jsonl.ots.b64` (Bitcoin confirmation pending). Batch 8 (3597...) now Bitcoin-confirmed (blocks 971910/971914/971954).
 
 Daily intake 20 Oct 2026 added `ledger-21.jsonl` (pl-094 to pl-103). SHA-256 of ledger-01..21: `f65fadca3adcf9d879b4dbd3f25fea716f8e09912acc7039cb809d37dc1182da`. Proof: `batches/ledger-2026-10-20.jsonl.ots.b64` (Bitcoin confirmation pending). Batch 9 (ad85...) now Bitcoin-confirmed (block 972057).
+
+Afternoon 11 Nov 2026 added `ledger-33.jsonl` (pl-138 to pl-143, paid section of Cold Civil War). SHA-256 of ledger-01..33: `f709038b7957b506e75514deb96eff38109c70cff12d6f3161b50d796d77586a`. Proof: `batches/ledger-2026-11-11-paid.jsonl.ots.b64` (Bitcoin confirmation pending). Morning 11 Nov proof (ledger-01..32, `3a4ca4a6…`) is Bitcoin-confirmed (block 975346).
