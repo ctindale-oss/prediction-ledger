@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-11-21T08:03:03+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "532c54d302a60d51b45b34b2c93b38d2f3e518e1cd3205e3b2ec0c8143d30df6",
+  "entry_count": 4,
+  "total_lines": 189,
+  "active_entries": 184,
+  "prior_sha256": "435f3cc0c3059b3790d8c33070ba0eb33ee82c5755229c85b71fe6f77b8c86a9",
+  "new_ids": [
+    "pl-181",
+    "pl-182",
+    "pl-183",
+    "pl-184"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-058"
+  ],
+  "note": "21 Nov 2026 daily intake. Substack essay 'Cold Civil War, Opening Move: The White House Captures Congress’s Auditor' (20 Nov 2026 12:02 UTC, full text from RSS): pl-181 (Ueland, if confirmed, 'Under this White House he will ... not sue'; scorable, conditional, inferred 0.90, queued, resolves 31 Jan 2029), pl-182 ('Under a Democratic president he can turn the same powers on full' / weapon 'comes out when it doesn’t'; unscorable). X posts 19 Nov 06:53 UTC to 20 Nov 12:05 UTC (9): pl-183 (I-Pulse silicon-carbide and capacitor work 'will close that gap' and 'will revolutionise the economics of hard-rock drilling'; unscorable, undated), pl-184 ('Labor are going ban children from getting any information on traditional families'; unscorable). No interview found. Nothing came due: pl-058 stays past due and unresolved (no delivered-cost model found; absence not proof); next due pl-169 (25 Nov), pl-071 (30 Nov). Appended only; first 185 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-21.jsonl (= concat github-parts/ledger-01..43.jsonl).",
+  "ots_file": "batches/ledger-2026-11-21.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 976796 / 976809 / 976843 (proof upgraded 22 Nov 2026)"
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-11-19T08:06:32+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "9d4e1202fd274516b291ed2099d57b4f9e7b73ff17b0239ad103b1cab9ad6531",
+  "entry_count": 3,
+  "total_lines": 175,
+  "active_entries": 171,
+  "prior_sha256": "189c5cef06b5bd483d761f4c2227534c3b524c709731a0b46197a9d6255da3a3",
+  "new_ids": [
+    "pl-169",
+    "pl-170",
+    "pl-171"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-012",
+    "pl-058"
+  ],
+  "note": "19 Nov 2026 daily intake. No new Substack essay since 'The Era of Judgment' (16 Nov). X posts 17 Nov 21:04 UTC to 18 Nov 21:05 UTC (4, retweets excluded): pl-169 ('another essay out in a few days' on passive investing, inferred 0.90, queued, resolves 25 Nov 2026), pl-170 (passive's automated causal loop broken only by demographics or war, unscorable), pl-171 (limiting factor in AI expansion is supply of skilled human operators, unscorable). Not logged: 'Everything was better in the 70s' (no forecast); singularity essay promo of 'The Era of Judgment' (already logged). No interview found. Nothing due. Appended only; first 172 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-19.jsonl (= concat github-parts/ledger-01..41.jsonl).",
+  "ots_file": "batches/ledger-2026-11-19.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 976487 / 976488 / 976511 / 976535 (upgraded 20 Nov 2026)"
+}

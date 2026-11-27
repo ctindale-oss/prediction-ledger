@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-20T08:03:43+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "435f3cc0c3059b3790d8c33070ba0eb33ee82c5755229c85b71fe6f77b8c86a9",
+  "entry_count": 10,
+  "total_lines": 185,
+  "active_entries": 180,
+  "prior_sha256": "9d4e1202fd274516b291ed2099d57b4f9e7b73ff17b0239ad103b1cab9ad6531",
+  "new_ids": [
+    "pl-172",
+    "pl-173",
+    "pl-174",
+    "pl-175",
+    "pl-176",
+    "pl-177",
+    "pl-178",
+    "pl-179",
+    "pl-180"
+  ],
+  "resolutions": [
+    {
+      "id": "pl-012",
+      "status": "resolved_true",
+      "outcome": 1,
+      "probability": 0.7,
+      "probability_flag": "inferred",
+      "brier": 0.09
+    }
+  ],
+  "still_unresolved_due": [
+    "pl-058"
+  ],
+  "note": "20 Nov 2026 daily intake. Three Substack essays of 19 Nov 2026 UTC, full text incl. footnotes from the Substack RSS feed. 'The First Shot of the Cold Civil War' (04:53 UTC): pl-172 (if Ueland is confirmed as comptroller general, 'that suit never comes'; conditional, inferred 0.90, queued, window his tenure to 31 Dec 2041), pl-173 (Vought's office 'will set the same dates' at the 30 Sep 2027 deadline; unscorable restatement of pl-136/pl-138), pl-174 (unless a veto-proof law before 30 Sep 2027, the White House decides which appropriations take effect; unscorable restatement of pl-137). 'Climate Ponzi: COP31’s draft orders a US$14.8 trillion build...' (04:24 UTC): pl-175 (title and 'The order cannot be filled'; composite, unscorable), pl-176 ('Tripling renewables by 2030 is impossible'; inferred 0.90, queued, resolves 31 Jul 2031 vs IRENA end-2030 capacity < 11,174 GW), pl-177 (grid 'cannot be finished by 2030'; unscorable), pl-178 (the world 'cannot find, test and license 570 sites' by mid-2028; inferred 0.90, queued, resolves 31 Dec 2028), pl-179 ('the world’s mines cannot supply its metal by 2030'; unscorable). 'The Adventures of Buckle Up Judy Shelton and the Tale of the Golden Solidus' (02:21 UTC): pl-180 (Shelton's 'buckle up' signals the gold-link change 'is coming'; unscorable restatement of pl-109/pl-110). X posts 18 Nov 21:05 UTC to 19 Nov 06:52 UTC (7): none logged (gate-locking joke reply; frontier-company new-hire share of young people fell from high-20s% to 4-5% in six months, an observation; 'can't fix 40-50 years of bad diet' paradox; generational reply; two bare link posts; Shelton essay promo). No interview found. Resolution: pl-012 resolved TRUE (World Bank Pink Sheet fertilizer index H1 2026 average 171.4, +22.0% on the Jan-Feb 2026 baseline; inferred 0.70, Brier 0.09). pl-058 stays past due and unresolved (no full delivered-cost model found; absence not proof). Appended only; first 175 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-20.jsonl (= concat github-parts/ledger-01..42.jsonl).",
+  "ots_file": "batches/ledger-2026-11-20.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
