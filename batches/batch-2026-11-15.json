@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-11-15T07:59:29+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "5209957f7506703d84c2b178f854857dae5da9e76a972ad22a5b81ea0d839152",
+  "entry_count": 1,
+  "total_lines": 156,
+  "active_entries": 152,
+  "prior_sha256": "5a78e52a51309a5d249447855b1dee3dc5c1718f02a8337a288bea287cf9c402",
+  "new_ids": [
+    "pl-152"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-012",
+    "pl-058"
+  ],
+  "note": "15 Nov 2026 daily intake. No new Substack essay since 11 Nov UTC; no new interview found. Added one call from an X quote post of 14 Nov 2026 UTC: pl-152 (Germany 'better learn quick because they don’t have long', unscorable). Not logged: two promotion posts for Cold Civil War (covered by pl-138 to pl-143) and short replies. Nothing due. Appended only; first 155 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-15.jsonl (= concat github-parts/ledger-01..37.jsonl).",
+  "ots_file": "batches/ledger-2026-11-15.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}

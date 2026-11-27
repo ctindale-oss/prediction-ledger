@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-17T08:04:07+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "05a5e3d55dac7f703459adb0df0b0d8fddf781c9869f9f08960d71f138bb8618",
+  "entry_count": 5,
+  "total_lines": 167,
+  "active_entries": 163,
+  "prior_sha256": "aefb3b589a44abe95d5eb036110f25a4f1336c92116144b8e4f3e60fd5d8aa99",
+  "new_ids": [
+    "pl-159",
+    "pl-160",
+    "pl-161",
+    "pl-162",
+    "pl-163"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-012",
+    "pl-058"
+  ],
+  "note": "17 Nov 2026 daily intake. One new Substack essay: 'The Era of Judgment' (16 Nov 2026 09:31 UTC; full text incl. paid section read): pl-159..pl-163, of which pl-161 is scorable (inferred 0.90, queued, resolves 31 Dec 2028) and four are unscorable. X posts since the last run: the Era of Judgment X Article link, a COP31 promotion complaint, a 'A safe climate is a fantasy' reply, a David Walliams quote post, and a Vought/Cold Civil War post (covered by pl-136..pl-143); no new forecast. No interview found. Nothing due. Appended only; first 162 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-17.jsonl (= concat github-parts/ledger-01..39.jsonl).",
+  "ots_file": "batches/ledger-2026-11-17.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 976187 / 976193 / 976209 (upgraded 18 Nov 2026)"
+}

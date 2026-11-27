@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-18T08:06:19+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "189c5cef06b5bd483d761f4c2227534c3b524c709731a0b46197a9d6255da3a3",
+  "entry_count": 5,
+  "total_lines": 172,
+  "active_entries": 168,
+  "prior_sha256": "05a5e3d55dac7f703459adb0df0b0d8fddf781c9869f9f08960d71f138bb8618",
+  "new_ids": [
+    "pl-164",
+    "pl-165",
+    "pl-166",
+    "pl-167",
+    "pl-168"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-012",
+    "pl-058"
+  ],
+  "note": "18 Nov 2026 daily intake. No new Substack essay since 'The Era of Judgment' (16 Nov). X posts 16 Nov 21:00 UTC to 17 Nov 21:04 UTC (7, retweets excluded): pl-164 (DAC at COP31 'literally can't be built', unscorable restatement of pl-080), pl-165 (Miller 'has a run nobody predicted', conditional, unscorable), pl-166 (Miller 'when he runs', inferred 0.90, queued, resolves 7 Nov 2028), pl-167 ('the entire system' implodes this decade, unscorable), pl-168 ('this coming civil war', unscorable). Not logged: COP31 tag post, 'climate models don't even approximate our situation' (no forecast), AI gurus post (no forecast). No interview found. Nothing due. Appended only; first 167 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-18.jsonl (= concat github-parts/ledger-01..40.jsonl).",
+  "ots_file": "batches/ledger-2026-11-18.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 976325 / 976330 / 976355 (upgraded 19 Nov 2026)"
+}
