@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-11-26T08:01:10+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "61d3485c525bbde1c18b23253393f190d9c0fe2b35b263d9e7c9968ad2405d92",
+  "entry_count": 3,
+  "total_lines": 206,
+  "active_entries": 200,
+  "prior_sha256": "a01bfb6ebfaa64e381e34bb63771ea7b8c413a20c1fd1494b7fcdfb009356943",
+  "new_ids": [
+    "pl-199",
+    "pl-200"
+  ],
+  "resolutions": [
+    {
+      "id": "pl-169",
+      "outcome": 0,
+      "status": "resolved_false",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.81
+    }
+  ],
+  "still_unresolved_due": [
+    "pl-058"
+  ],
+  "note": "26 Nov 2026 daily intake. Resolved pl-169 FALSE (no passive-investing essay public by end of 25 Nov 2026 AEDT; Brier 0.81 on inferred 0.90). Substack 'Trump’s Ten Months Looks Impossible Until You Look at Tajikistan' (24 Nov 2026 21:48 UTC; full text from RSS): pl-199 (the ten-month test to September 2027 'holds for antimony through reallocation, for germanium in tonnage, and for gallium only if new recovery circuits start on time'; unscorable). X 24 Nov: pl-200 (gender-debate posts 'will become virtually invisible', 'trad women sites will be closed'; unscorable). pl-058 stays past due and unresolved. Appended only; first 203 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-26.jsonl (= concat github-parts/ledger-01..48.jsonl).",
+  "ots_file": "batches/ledger-2026-11-26.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 977570 / 977583 / 977592 (upgraded 27-28 Nov 2026)"
+}

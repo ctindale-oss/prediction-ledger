@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-24T08:08:23+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "610ea0b5e72c4f94bca1da8f94c2ad441b1987280f6fc8569576da4171f73dd8",
+  "entry_count": 8,
+  "total_lines": 201,
+  "active_entries": 196,
+  "prior_sha256": "32d3239964df6c16e5cb409031f85e9d5ef27eadcc4df4e64c84df359a886262",
+  "new_ids": [
+    "pl-189",
+    "pl-190",
+    "pl-191",
+    "pl-192",
+    "pl-193",
+    "pl-194",
+    "pl-195",
+    "pl-196"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-058"
+  ],
+  "note": "24 Nov 2026 daily intake. Substack 'Cold Civil War, Third Move: Shopping for a Supreme Court Trigger' (23 Nov 2026 05:18 UTC; full text incl. paid section read): pl-189 (pocket rescission in August 2027; inferred 0.70), pl-190 (rescission request after the next funding deal; inferred 0.70), pl-191 (Ueland push and contractor-order guidance; unscorable), pl-192 (likeliest trigger case is foreign aid; inferred 0.70). X 23 Nov: pl-193 (Democrats will try to force a case on their own facts; inferred 0.90), pl-194 (if the Court sides with him; conditional, unscorable), pl-195 (IPCC AR7 will rest on scenarios that do not count plankton DMS; inferred 0.90), pl-196 (Digital Duty of Care bill 'is the gag'; unscorable). Nothing came due; pl-058 stays past due and unresolved; pl-187 condition appears met by the 23 Nov essay but its resolution date is 29 Nov 2026, so it is resolved then. Appended only; first 193 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-24.jsonl (= concat github-parts/ledger-01..46.jsonl).",
+  "ots_file": "batches/ledger-2026-11-24.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed: Bitcoin blocks 977276 / 977280 / 977282 (upgraded 25 Nov 2026)"
+}
