@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-11-28T08:04:04+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "b986f4164ffceea8bd0ee564096c835da71a0366b0dc3d35a3c62db0e41d4383",
+  "entry_count": 4,
+  "total_lines": 210,
+  "active_entries": 203,
+  "prior_sha256": "61d3485c525bbde1c18b23253393f190d9c0fe2b35b263d9e7c9968ad2405d92",
+  "new_ids": [
+    "pl-201",
+    "pl-202",
+    "pl-203"
+  ],
+  "resolutions": [
+    {
+      "id": "pl-058",
+      "outcome": 1,
+      "status": "resolved_true",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.01
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "28 Nov 2026 daily intake. Resolved pl-058 TRUE (the 'full model' promised in 'AI Is Cheap. Building It Isn’t' on 3 Apr 2026 appeared as 'The Reserve Currency Trap: The Mechanics of US Industrial Erosion', 27 May 2026, before the 31 May deadline; Brier 0.01 on inferred 0.90). Substack 'They Paid for the Law That Makes Your Opinions Illegal' (27 Nov 2026 01:20 UTC; full text from RSS): pl-201 (certain political opinions 'will be suppressed under the online safety law'; unscorable) and pl-202 (the opinion that a person cannot change biological sex 'will be suppressed'; unscorable). X 27 Nov: pl-203 (parents' ability to alert other parents via social media 'will be reduced to zero'; unscorable). The 27 Nov essay is a new long-form essay inside pl-187's window (resolves 29 Nov); pl-187 and pl-071 not resolved early. Appended only; first 206 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-28.jsonl (= concat github-parts/ledger-01..49.jsonl).",
+  "ots_file": "batches/ledger-2026-11-28.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
