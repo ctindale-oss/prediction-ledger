@@ -45,3 +45,9 @@ Update 13 Oct 2026: the batch 4 proof (75 lines, `935466e6...`) is Bitcoin-confi
 - SHA-256(ledger.jsonl) = `f65fadca3adcf9d879b4dbd3f25fea716f8e09912acc7039cb809d37dc1182da` (104 lines; 103 active after supersede)
 - New: pl-094–pl-103 from the 18 Oct 2026 Bitcoin Magazine Podcast interview 'Financial Repression in the Age of Superintelligence' (host Spencer Nichols), transcribed locally from the episode audio. pl-099 ("America's next leader is likely to be exactly the same") is inferred 0.70, due 31 Mar 2030; the other nine are unscorable as worded. No resolutions.
 - Proof: batches/ledger-2026-10-20.jsonl.ots (Bitcoin pending). Prior batch ad85… now Bitcoin-confirmed (block 972057).
+
+## Daily intake 30 Nov 2026
+- SHA-256(ledger.jsonl) = `fcdb97d77a05971c828edb8b4c26f918a7e03ba3a9e0ffbb7ff03163a67252a4` (215 lines; 206 active after supersede)
+- Resolved: pl-071 TRUE. The essay promised on X on 10 Oct 2026 (free-market capitalism "claimed to be the most efficient but it's not. It eventually hollows out your economy", set against Hamilton/Menzies state capitalism) appeared as 'The Unconstitutional De-industrialisation of America by a Foreign Committee' (5 Nov 2026); 'India's Existential Material Trap, Part Two' (13 Oct 2026) made the same argument earlier. Inferred 0.90, Brier 0.01.
+- New: pl-204–pl-206 from X (29–30 Nov 2026) on the USAID files and the coming constitutional conflict over impoundment; all unscorable as worded, with suggested tests in the notes.
+- Proof: batches/ledger-2026-11-30.jsonl.ots (Bitcoin pending). Prior batch 320b5e27… (29 Nov) now Bitcoin-confirmed (blocks 977995/978002/978028).
