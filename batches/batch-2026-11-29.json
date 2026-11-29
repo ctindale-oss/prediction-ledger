@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-29T08:06:41+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "320b5e273f3ed27871a3fe3a3eda8744abe649a6710494576fa172136d8237db",
+  "entry_count": 1,
+  "total_lines": 211,
+  "active_entries": 203,
+  "prior_sha256": "b986f4164ffceea8bd0ee564096c835da71a0366b0dc3d35a3c62db0e41d4383",
+  "new_ids": [],
+  "resolutions": [
+    {
+      "id": "pl-187",
+      "outcome": 1,
+      "status": "resolved_true",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.01
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "29 Nov 2026 daily intake. Resolved pl-187 TRUE: the 'really big piece due out in the next few days' (X, 22 Nov 2026 AEDT) was matched by a new long-form essay, 'Cold Civil War, Third Move' (23 Nov 2026 AEDT), followed by three more in the seven-day window; none is on gold, so the gold-revaluation thread stays with pl-188. Brier 0.01 on inferred 0.90. No new Substack posts since 27 Nov and no new @ctindale X posts since 27 Nov 10:35 UTC (X API checked 29 Nov 2026); no new calls. pl-071 falls due 30 Nov. Appended only; first 210 lines still hash to prior_sha256. Proof over batches/ledger-2026-11-29.jsonl (= concat github-parts/ledger-01..50.jsonl).",
+  "ots_file": "batches/ledger-2026-11-29.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
