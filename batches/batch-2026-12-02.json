@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-02T07:58:38+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "fbd073155fa0b2cca47b72090a7449e2245a864fafffd344cb6c0994bbc610c2",
+  "entry_count": 1,
+  "total_lines": 216,
+  "active_entries": 207,
+  "prior_sha256": "fcdb97d77a05971c828edb8b4c26f918a7e03ba3a9e0ffbb7ff03163a67252a4",
+  "new_ids": [
+    "pl-207"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "2 Dec 2026 daily intake. No new Substack posts since 27 Nov. X 30 Nov-2 Dec: pl-207 (1 Dec reply: 'It won’t be a congressional investigation because trumps not going to let them talk to the bureaucracy ... this turns into a full constitutional crisis that Trump takes to SCOTUS to over turn the Impoundment Control Act 1974'); unscorable. No call fell due (next pl-002 and pl-047 on 31 Dec 2026). Appended only; first 215 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-02.jsonl (= concat github-parts/ledger-01..52.jsonl).",
+  "ots_file": "batches/ledger-2026-12-02.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "confirmed 4 Dec 2026: Bitcoin blocks 978386 / 978401 / 978433"
+}
