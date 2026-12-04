@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-05T08:01:17+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "179aa83e4fd003db34bb5dcfb8ad0354cb90566032185179a5e2058065d9e407",
+  "entry_count": 1,
+  "total_lines": 218,
+  "active_entries": 209,
+  "prior_sha256": "4ee1c5f926dc3d36fb78a8a95c090332f1056467628bcdd0d55ec4f5c237f0b0",
+  "new_ids": [
+    "pl-209"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "5 Dec 2026 daily intake. New Substack post 4 Dec 00:31 UTC 'Thank you for becoming a founding member' (paid, full text read): pl-209 logged ('Some significant, groundbreaking work comes out over the next week. It touches on bonds, gold and the theory behind passive investment.'), inferred 0.90, due 11 Dec 2026. X since 2128401890249695544: 3 posts (Telstra service complaints with Telstra connection figures, Stephen and Katie Miller quote); no forecast. No call fell due (next pl-209 on 11 Dec, pl-002 and pl-047 on 31 Dec 2026). Appended only; first 217 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-05.jsonl (= concat github-parts/ledger-01..54.jsonl). 4 Dec proof upgraded 5 Dec: Bitcoin blocks 978677 / 978682 / 978684.",
+  "ots_file": "batches/ledger-2026-12-05.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
