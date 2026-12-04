@@ -51,3 +51,7 @@ Update 13 Oct 2026: the batch 4 proof (75 lines, `935466e6...`) is Bitcoin-confi
 - Resolved: pl-071 TRUE. The essay promised on X on 10 Oct 2026 (free-market capitalism "claimed to be the most efficient but it's not. It eventually hollows out your economy", set against Hamilton/Menzies state capitalism) appeared as 'The Unconstitutional De-industrialisation of America by a Foreign Committee' (5 Nov 2026); 'India's Existential Material Trap, Part Two' (13 Oct 2026) made the same argument earlier. Inferred 0.90, Brier 0.01.
 - New: pl-204–pl-206 from X (29–30 Nov 2026) on the USAID files and the coming constitutional conflict over impoundment; all unscorable as worded, with suggested tests in the notes.
 - Proof: batches/ledger-2026-11-30.jsonl.ots (Bitcoin pending). Prior batch 320b5e27… (29 Nov) now Bitcoin-confirmed (blocks 977995/978002/978028).
+## Daily intake 2 Dec 2026
+- SHA-256(ledger.jsonl) = `fbd073155fa0b2cca47b72090a7449e2245a864fafffd344cb6c0994bbc610c2` (216 lines; 207 active after supersede)
+- New: pl-207 from a 1 Dec 2026 X reply ("It won’t be a congressional investigation because trumps not going to let them talk to the bureaucracy ... this turns into a full constitutional crisis that Trump takes to SCOTUS to over turn the Impoundment Control Act 1974"); unscorable as worded. No call fell due; next due pl-002 and pl-047 on 31 Dec 2026.
+- Proof: batches/ledger-2026-12-02.jsonl.ots (Bitcoin pending). Prior batch fcdb… now Bitcoin-confirmed (blocks 978116/978132/978135).
