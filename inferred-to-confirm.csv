@@ -82,3 +82,7 @@ pl-193,"A ruling turns on its facts. Vought needs money that is easy to justify 
 pl-195,"The shared scenarios that will feed the next assessment by the Intergovernmental Panel on Climate Change, the UN's climate science body, give plankton and their gas no explicit treatment. The UN's next assessment will rest on scenarios that do not count the ocean's natural sunshade thinning.",'will rest on' (mapped as 'will'),0.9,
 pl-197,Kevin Warsh was sworn in as Fed Chair on 22 May 2026 and will preside when the Board votes on the final rule.,'will preside' (mapped as 'will'),0.9,
 pl-209,"Some significant, groundbreaking work comes out over the next week. It touches on bonds, gold and the theory behind passive investment.","'comes out over the next week' (categorical, mapped as 'will')",0.9,
+pl-210,"Two essays are about to drop.
+
+I call it the Supra State","'are about to drop' (categorical, mapped as 'will')",0.9,
+pl-211,the Chinese models arent going to capture signifcant market share. Id put Chinese 2030 market share number at below 0-5%.,"'arent going to capture' (categorical, mapped as 'will' for the claim as stated); the '0-5%' is his magnitude, not a probability",0.9,

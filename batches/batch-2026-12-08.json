@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-12-08T08:00:41+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "37b4883c107062a4470e21042f50bd0bc0badcbcb56f8d5bb370b007bf06d68b",
+  "entry_count": 5,
+  "total_lines": 223,
+  "active_entries": 214,
+  "prior_sha256": "179aa83e4fd003db34bb5dcfb8ad0354cb90566032185179a5e2058065d9e407",
+  "new_ids": [
+    "pl-210",
+    "pl-211",
+    "pl-212",
+    "pl-213",
+    "pl-214"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "8 Dec 2026 daily intake. No new Substack post since 4 Dec. X since 2129337494059864244: 3 posts (7 Dec). Logged pl-210 ('Two essays are about to drop. I call it the Supra State', inferred 0.90, due 14 Dec 2026), pl-211 (Chinese models 2030 market share 'below 0-5%', inferred 0.90, due 30 Jun 2031), and unscorable pl-212 (Colossus 2 tokens per watt), pl-213 (Covid conditional), pl-214 ('how eventful 2027-28 are going to be'). No call fell due (next pl-209 on 11 Dec, pl-210 on 14 Dec, pl-002 and pl-047 on 31 Dec 2026). Appended only; first 218 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-08.jsonl (= concat github-parts/ledger-01..55.jsonl).",
+  "ots_file": "batches/ledger-2026-12-08.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
