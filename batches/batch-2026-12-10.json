@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-10T08:02:46+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "550018d41645af6e9721bf7c4fc318ac9b9902fa935d0a5bd37c1f31b31599fe",
+  "entry_count": 6,
+  "total_lines": 235,
+  "active_entries": 226,
+  "prior_sha256": "e6acb647b43fc9ce5b089a315219cd767d3d298a4bcec51cfef7134bbb9d5d81",
+  "new_ids": [
+    "pl-221",
+    "pl-222",
+    "pl-223",
+    "pl-224",
+    "pl-225",
+    "pl-226"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "10 Dec 2026 daily intake. Substack: nothing new since 8 Dec (RSS checked). X since 2130271070259413454: 14 posts (9 Dec), mostly replies on AI frontier companies, Warsh and the bond market. Logged pl-221 ('New treasury essay out in the next few days', inferred 0.90, due 16 Dec 2026) and pl-222 ('At some point in 2027, DC construction will grind to a halt', inferred 0.90, US Census data-center construction 2027 vs 2026, due 31 Mar 2028); unscorable pl-223 ('over supply isn’t likely in the next 3 years'), pl-224 ('I guarantee a few will go broke ... maybe Oracle'), pl-225 ('Tokens per watt is set to rise x50-100 fold'), pl-226 ('Boomer passive capital flows don't slow to 2032-ish'). No call fell due (pl-209 on 11 Dec, pl-210 on 14 Dec). Appended only; first 229 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-10.jsonl (= concat github-parts/ledger-01..57.jsonl). 9 Dec proof upgraded 10 Dec: Bitcoin blocks 979334 / 979360 / 979382. No new interview found.",
+  "ots_file": "batches/ledger-2026-12-10.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
