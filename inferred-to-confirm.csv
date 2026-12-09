@@ -87,3 +87,5 @@ pl-210,"Two essays are about to drop.
 I call it the Supra State","'are about to drop' (categorical, mapped as 'will')",0.9,
 pl-211,the Chinese models arent going to capture signifcant market share. Id put Chinese 2030 market share number at below 0-5%.,"'arent going to capture' (categorical, mapped as 'will' for the claim as stated); the '0-5%' is his magnitude, not a probability",0.9,
 pl-215,"The United Kingdom’s under-16 social media ban will adopt Australia’s design, and Australia’s penalty design adopts Britain’s.","'will adopt' (categorical, mapped as 'will'); second clause present tense, not scored",0.9,
+pl-221,New treasury essay out in the next few days that it think will surprise nearly everyone .,"'out in the next few days' (read as 'will', as for pl-104 and pl-169)",0.9,
+pl-222,"At some point in 2027, DC construction will grind to a halt; frictions like energy, critical metals, and transformer supply will make it super hard to bring more supply online.",'will grind to a halt' (mapped as 'will'),0.9,
