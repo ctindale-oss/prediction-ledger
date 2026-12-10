@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-12-11T08:04:43+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "5f59c4dd68188e2462dcc4531d9385f35b27d2a76450e98656b17d6a236d156e",
+  "entry_count": 1,
+  "total_lines": 236,
+  "active_entries": 227,
+  "prior_sha256": "550018d41645af6e9721bf7c4fc318ac9b9902fa935d0a5bd37c1f31b31599fe",
+  "new_ids": [
+    "pl-227"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-209"
+  ],
+  "note": "11 Dec 2026 daily intake. Substack: nothing new since 8 Dec (RSS and /api/v1/posts checked). X since 2130692687309504971: 1 post (10 Dec), a quote post on secured open-weight AI models. Logged pl-227 ('China won’t take more than 5% market share on open weight globally'; unscorable, no date or measure). Due today: pl-209 (bonds/gold/passive work 'over the next week'); its fixed window runs to the end of 11 Dec 2026 Australia/Sydney, which had not passed at this run (about 08:00 AEDT), so it is deferred to the 12 Dec run, as pl-169 was. So far no new essay on bonds, gold or passive-investment theory has appeared since 4 Dec (the 8 Dec essays are on USAID and the Supra State). Appended only; first 235 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-11.jsonl (= concat github-parts/ledger-01..58.jsonl). 10 Dec proof upgrade tried 11 Dec: still pending Bitcoin confirmation. No new interview found.",
+  "ots_file": "batches/ledger-2026-12-11.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
