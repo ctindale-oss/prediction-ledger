@@ -1,0 +1,80 @@
+[
+ {
+  "conversation_id": "2130917163053809951",
+  "created_at": "2026-12-10T06:46:56.000Z",
+  "edit_history_tweet_ids": [
+   "2130917163053809951"
+  ],
+  "entities": {
+   "urls": [
+    {
+     "description": "IonQ is a leader in quantum computing, offering some of the most useful and capable quantum computers in the industry. By making our quantum hardware accessible through Amazon Braket, we’re empowering organizations and developers to solve the world’s most complex problems in chemistry and materials simulation, logistics and optimization, pharmaceutical and security applications. \"Our trapped-ion technology is backed by decades of scientific progress, and we are excited that more customers than ever can",
+     "display_url": "aws.amazon.com/braket/quantum…",
+     "end": 244,
+     "expanded_url": "https://aws.amazon.com/braket/quantum-computers/ionq/",
+     "start": 221,
+     "status": 200,
+     "title": "ionq",
+     "unwound_url": "https://aws.amazon.com/braket/quantum-computers/ionq/",
+     "url": "https://t.co/poceJU8Wgy"
+    },
+    {
+     "display_url": "x.com/marionawfal/st…",
+     "end": 268,
+     "expanded_url": "https://twitter.com/marionawfal/status/2130595810609901886",
+     "start": 245,
+     "url": "https://t.co/EHv43zdntz"
+    }
+   ]
+  },
+  "id": "2130917163053809951",
+  "referenced_tweets": [
+   {
+    "id": "2130595810609901886",
+    "type": "quoted"
+   }
+  ],
+  "text": "ASes is already offering a cloud based  fully  secured open weight model called Ergo to its customers . It’s also got a full quantum offering from IonQ . China won’t take more than 5% market share on open weight globally https://t.co/poceJU8Wgy https://t.co/EHv43zdntz",
+  "url": "https://x.com/i/status/2130917163053809951",
+  "quoted": {
+   "attachments": {
+    "media_keys": [
+     "13_2130570406658478080"
+    ]
+   },
+   "conversation_id": "2130595810609901886",
+   "created_at": "2026-12-09T09:30:00.000Z",
+   "edit_history_tweet_ids": [
+    "2130595810609901886"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/mZLQBiL4tV",
+      "end": 574,
+      "expanded_url": "https://x.com/clashreport/status/2130570443773919412/video/1",
+      "media_key": "13_2130570406658478080",
+      "start": 551,
+      "url": "https://t.co/mZLQBiL4tV"
+     }
+    ]
+   },
+   "id": "2130595810609901886",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/clashreport/st…",
+       "end": 574,
+       "expanded_url": "https://x.com/clashreport/status/2130570443773919412/video/1",
+       "start": 551,
+       "url": "https://t.co/mZLQBiL4tV"
+      }
+     ]
+    },
+    "text": "🇺🇸🇨🇳 Condoleezza Rice has a warning for every CEO switching to cheap Chinese AI models.\n\n\"I'm hearing from a lot of CEOs right now, 'Well, you know, the open-source Chinese models, they're pretty good.' And they are. 'And they're going to help my costs because they're not very expensive.'\n\nYeah, but it's not going to be your risk officer who's testifying before the U.S. Congress when your Chinese model puts something into your system that ends up in the U.S. grid.\"\n\nCheap AI today, VERY expensive congressional hearing tomorrow 😬\n\nWriter: Julie\n https://t.co/mZLQBiL4tV"
+   },
+   "text": "🇺🇸🇨🇳 Condoleezza Rice has a warning for every CEO switching to cheap Chinese AI models.\n\n\"I'm hearing from a lot of CEOs right now, 'Well, you know, the open-source Chinese models, they're pretty good.' And they are. 'And they're going to help my costs because they're not very"
+  }
+ }
+]
