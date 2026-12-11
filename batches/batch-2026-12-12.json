@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-12T07:59:24+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "de1f9ce6a8f2bae29f5390a57dadbc4d06c1d99f796b705d6b4272f134f27d28",
+  "entry_count": 4,
+  "total_lines": 240,
+  "active_entries": 230,
+  "prior_sha256": "5f59c4dd68188e2462dcc4531d9385f35b27d2a76450e98656b17d6a236d156e",
+  "new_ids": [
+    "pl-228",
+    "pl-229",
+    "pl-230"
+  ],
+  "resolutions": [
+    {
+      "id": "pl-209",
+      "status": "resolved_false",
+      "outcome": 0,
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.81
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "12 Dec 2026 daily intake. Substack: nothing new since 8 Dec (RSS and /api/v1/posts checked). X since 2130917163053809951: 9 posts (10-11 Dec). Logged pl-228 ('Extraordinary philosophical questions get asked and answered in the next few years'), pl-229 (silver: 'It has to break ... a stop inventory type turn to expect') and pl-230 (silver: 'it might mark a turn'), all unscorable. Not logged: 'How do you stop open source models screwing up your revenue plan? Ban or regulate them.' (commentary, not a forecast) and the Jensen counterfactual. Resolved pl-209 FALSE: no bonds/gold/passive-investment essay public by end of 11 Dec AEDT (Brier 0.81, inferred). Appended only; first 236 lines still hash to prior_sha256. Proof over batches/ledger-2026-12-12.jsonl (= concat github-parts/ledger-01..59.jsonl). 10 Dec proof upgraded 12 Dec: Bitcoin blocks 979470 / 979472 / 979502 / 979503; 11 Dec proof: blocks 979608 / 979626 / 979643. No new interview found.",
+  "ots_file": "batches/ledger-2026-12-12.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
