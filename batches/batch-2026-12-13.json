@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-12-13T08:03:42+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "d179c0fead9b438b7c94eae2f147c3bd7519eaf55d279b0714af6566df9e9652",
+  "entry_count": 5,
+  "total_lines": 245,
+  "active_entries": 235,
+  "prior_sha256": "de1f9ce6a8f2bae29f5390a57dadbc4d06c1d99f796b705d6b4272f134f27d28",
+  "new_ids": [
+    "pl-231",
+    "pl-232",
+    "pl-233",
+    "pl-234",
+    "pl-235"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "13 Dec 2026 daily intake. Substack: nothing new since 8 Dec (RSS checked). X since 2131310601427374186: 6 posts (11-12 Dec), including a retweet of the Miles Franklin clip of his 11 Dec interview with Michelle Makori. Logged pl-231 (interview: 'I think we've got a bond crisis coming. It may be not '27, it might be '28, but it's going to come to the fore'; inferred 0.70, ledger-set test, due 31 Jan 2029, queued to confirm), pl-232 (new Bretton Woods), pl-233 (Taiwan blockade 'can’t be broken without a full blown attack'), pl-234 (medicine blockade 'over 2m deaths if it last 12 months') and pl-235 (open-source AI 'about to be surrounded by congressional regulatory friction'), all unscorable. Not logged: 'Not embargoed in this countries yet' and the authoritarian-left posts (commentary). Nothing due (next: pl-210 14 Dec, pl-221 16 Dec). Full 78 min interview not yet read (YouTube download blocked). Appended only; first 240 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2026-12-13.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}

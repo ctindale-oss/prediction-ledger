@@ -1,0 +1,443 @@
+{
+ "parents": [
+  {
+   "created_at": "2026-12-11T22:35:46.000Z",
+   "edit_history_post_ids": [
+    "2131518331781894395"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "18230195",
+      "start": 0,
+      "username": "ctindale"
+     }
+    ]
+   },
+   "id": "2131518331781894395",
+   "referenced_tweets": [
+    {
+     "id": "2131518099350286691",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ctindale I'm very much in favour of open source but this tech won't stop getting better faster.",
+   "url": "https://x.com/i/status/2131518331781894395"
+  },
+  {
+   "created_at": "2026-12-10T23:23:12.000Z",
+   "edit_history_post_ids": [
+    "2131167879366353247"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/gavmccracken/s…",
+      "end": 114,
+      "expanded_url": "https://twitter.com/gavmccracken/status/2131018478455021584",
+      "start": 91,
+      "url": "https://t.co/2Xf3Ic0MN2"
+     }
+    ]
+   },
+   "id": "2131167879366353247",
+   "referenced_tweets": [
+    {
+     "id": "2131018478455021584",
+     "type": "quoted"
+    }
+   ],
+   "text": "How do you stop open source models screwing  up your revenue plan? \n\nBan or regulate them. https://t.co/2Xf3Ic0MN2",
+   "url": "https://x.com/i/status/2131167879366353247"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2131747023925678080"
+    ]
+   },
+   "created_at": "2026-12-12T13:54:31.000Z",
+   "edit_history_post_ids": [
+    "2131749540193529916"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 98,
+      "id": "18230195",
+      "start": 89,
+      "username": "ctindale"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/mwbBNH7drl",
+      "end": 302,
+      "expanded_url": "https://x.com/MilesFranklinCo/status/2131749540193529916/video/1",
+      "media_key": "13_2131747023925678080",
+      "start": 279,
+      "url": "https://t.co/mwbBNH7drl"
+     }
+    ]
+   },
+   "id": "2131749540193529916",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 98,
+       "id": "18230195",
+       "start": 89,
+       "username": "ctindale"
+      },
+      {
+       "end": 847,
+       "id": "3226670399",
+       "start": 832,
+       "username": "MichelleMakori"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "youtu.be/5aYJ6jPS51o?si…",
+       "end": 872,
+       "expanded_url": "https://youtu.be/5aYJ6jPS51o?si=2Kl3SW35K8HoMrKR",
+       "start": 849,
+       "url": "https://t.co/MuIhSB5msz"
+      }
+     ]
+    },
+    "text": "Is America’s debt burden setting the stage for a global financial crisis?\n\nCraig Tindale @ctindale warns that the U.S. Treasury market is becoming increasingly dependent on synthetic buyers as traditional bond buyers retreat. He sees a potential sovereign debt crisis in 2027 or 2028, alongside a wider polycrisis that could reshape the global financial system.\n\nBut Tindale’s broader concern goes beyond debt. He argues that decades of prioritizing financial markets and cheap outsourced production have left Western economies dangerously dependent on foreign rivals for the materials and industrial capacity they need. He believes rebuilding that productive foundation is essential to restoring economic balance and resilience.\n\nCould we be approaching a new Bretton Woods moment?\n\nWatch the full interview on The Real Story with @MichelleMakori: https://t.co/MuIhSB5msz"
+   },
+   "text": "Is America’s debt burden setting the stage for a global financial crisis?\n\nCraig Tindale @ctindale warns that the U.S. Treasury market is becoming increasingly dependent on synthetic buyers as traditional bond buyers retreat. He sees a potential sovereign debt crisis in 2027 or https://t.co/mwbBNH7drl",
+   "url": "https://x.com/i/status/2131749540193529916"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "duration_ms": 116966,
+    "media_key": "13_2131747023925678080",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131747023925678080/img/-B1kRObskxFeaTiv.jpg",
+    "type": "video",
+    "variants": [
+     {
+      "bit_rate": 2176000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131747023925678080/vid/avc1/1280x720/jbWMKdW_ceKWaEI6.mp4"
+     },
+     {
+      "bit_rate": 832000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131747023925678080/vid/avc1/640x360/PMk1OlyrmYOnw4T7.mp4"
+     },
+     {
+      "content_type": "application/x-mpegURL",
+      "url": "https://video.twimg.com/amplify_video/2131747023925678080/pl/j4GxxDqtg8BgEsHJ.m3u8?v=678"
+     },
+     {
+      "bit_rate": 256000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131747023925678080/vid/avc1/480x270/Acx3h_7QMNv0dvKy.mp4"
+     },
+     {
+      "bit_rate": 10368000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131747023925678080/vid/avc1/1920x1080/b6Vvu1FAHFAAoAud.mp4"
+     }
+    ]
+   },
+   {
+    "duration_ms": 377500,
+    "media_key": "13_2131543461774196736",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131543461774196736/img/g8jgvBUvfJ04D9qa.jpg",
+    "type": "video",
+    "variants": [
+     {
+      "bit_rate": 10368000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131543461774196736/vid/avc1/1920x1080/MD-EndzPnSnKDOcZ.mp4"
+     },
+     {
+      "bit_rate": 2176000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131543461774196736/vid/avc1/1280x720/1laP-VOUFMcf5mBP.mp4"
+     },
+     {
+      "bit_rate": 256000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131543461774196736/vid/avc1/480x270/PjX6wUmR3wCAjJoY.mp4"
+     },
+     {
+      "content_type": "application/x-mpegURL",
+      "url": "https://video.twimg.com/amplify_video/2131543461774196736/pl/9dgV3S7sFDktRWMM.m3u8?v=1b9"
+     },
+     {
+      "bit_rate": 832000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2131543461774196736/vid/avc1/640x360/Mq74EUK-W3MmMuN-.mp4"
+     }
+    ]
+   }
+  ],
+  "posts": [
+   {
+    "conversation_id": "2131753605438792024",
+    "created_at": "2026-12-12T14:10:40.000Z",
+    "edit_history_post_ids": [
+     "2131753605438792024"
+    ],
+    "id": "2131753605438792024",
+    "note_tweet": {
+     "entities": {
+      "hashtags": [
+       {
+        "end": 571,
+        "start": 565,
+        "tag": "China"
+       },
+       {
+        "end": 579,
+        "start": 572,
+        "tag": "Taiwan"
+       },
+       {
+        "end": 593,
+        "start": 580,
+        "tag": "WarIndicator"
+       }
+      ],
+      "mentions": [
+       {
+        "end": 610,
+        "id": "1889019333960998912",
+        "start": 594,
+        "username": "SecScottBessent"
+       },
+       {
+        "end": 618,
+        "id": "1883257372740591616",
+        "start": 611,
+        "username": "SecWar"
+       },
+       {
+        "end": 625,
+        "id": "1879650942410481666",
+        "start": 619,
+        "username": "POTUS"
+       },
+       {
+        "end": 641,
+        "id": "39344374",
+        "start": 626,
+        "username": "DonaldJTrumpJr"
+       },
+       {
+        "end": 650,
+        "id": "24112747",
+        "start": 642,
+        "username": "USPACOM"
+       }
+      ]
+     },
+     "text": "‼️ China just took another step preparing for war with the United States ‼️\nChina’s $1T+ sovereign wealth fund (CIC) has told Blackstone, BlackRock, TPG and other major U.S. private equity firms it is pausing all new investments in funds with U.S. exposure.\nThe CCP knows that once it moves on Taiwan, those private equity stakes will be frozen or seized. They are pulling capital out of the deepest, most liquid, highest-returning capital markets on earth before that happens.\nThis is a financial and economic warning signal. Xi continues to prepare for conflict.\n#China #Taiwan #WarIndicator @SecScottBessent @SecWar @POTUS @DonaldJTrumpJr @USPACOM"
+    },
+    "text": "‼️ China just took another step preparing for war with the United States ‼️\nChina’s $1T+ sovereign wealth fund (CIC) has told Blackstone, BlackRock, TPG and other major U.S. private equity firms it is pausing all new investments in funds with U.S. exposure.\nThe CCP knows that"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2131747023925678080"
+     ]
+    },
+    "conversation_id": "2131749540193529916",
+    "created_at": "2026-12-12T13:54:31.000Z",
+    "edit_history_post_ids": [
+     "2131749540193529916"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 98,
+       "id": "18230195",
+       "start": 89,
+       "username": "ctindale"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/mwbBNH7drl",
+       "end": 302,
+       "expanded_url": "https://x.com/MilesFranklinCo/status/2131749540193529916/video/1",
+       "media_key": "13_2131747023925678080",
+       "start": 279,
+       "url": "https://t.co/mwbBNH7drl"
+      }
+     ]
+    },
+    "id": "2131749540193529916",
+    "note_tweet": {
+     "entities": {
+      "mentions": [
+       {
+        "end": 98,
+        "id": "18230195",
+        "start": 89,
+        "username": "ctindale"
+       },
+       {
+        "end": 847,
+        "id": "3226670399",
+        "start": 832,
+        "username": "MichelleMakori"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "youtu.be/5aYJ6jPS51o?si…",
+        "end": 872,
+        "expanded_url": "https://youtu.be/5aYJ6jPS51o?si=2Kl3SW35K8HoMrKR",
+        "start": 849,
+        "url": "https://t.co/MuIhSB5msz"
+       }
+      ]
+     },
+     "text": "Is America’s debt burden setting the stage for a global financial crisis?\n\nCraig Tindale @ctindale warns that the U.S. Treasury market is becoming increasingly dependent on synthetic buyers as traditional bond buyers retreat. He sees a potential sovereign debt crisis in 2027 or 2028, alongside a wider polycrisis that could reshape the global financial system.\n\nBut Tindale’s broader concern goes beyond debt. He argues that decades of prioritizing financial markets and cheap outsourced production have left Western economies dangerously dependent on foreign rivals for the materials and industrial capacity they need. He believes rebuilding that productive foundation is essential to restoring economic balance and resilience.\n\nCould we be approaching a new Bretton Woods moment?\n\nWatch the full interview on The Real Story with @MichelleMakori: https://t.co/MuIhSB5msz"
+    },
+    "text": "Is America’s debt burden setting the stage for a global financial crisis?\n\nCraig Tindale @ctindale warns that the U.S. Treasury market is becoming increasingly dependent on synthetic buyers as traditional bond buyers retreat. He sees a potential sovereign debt crisis in 2027 or https://t.co/mwbBNH7drl"
+   },
+   {
+    "conversation_id": "2131594266375852375",
+    "created_at": "2026-12-12T03:37:30.000Z",
+    "edit_history_post_ids": [
+     "2131594266375852375"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/bgurley/status…",
+       "end": 78,
+       "expanded_url": "https://twitter.com/bgurley/status/2131458851761172516",
+       "start": 55,
+       "url": "https://t.co/MJUoZhl9Tz"
+      }
+     ]
+    },
+    "id": "2131594266375852375",
+    "referenced_tweets": [
+     {
+      "id": "2131458851761172516",
+      "type": "quoted"
+     }
+    ],
+    "text": "100% we are living the most absurd regulatory capture. https://t.co/MJUoZhl9Tz"
+   },
+   {
+    "conversation_id": "2131575650498879969",
+    "created_at": "2026-12-12T02:36:55.000Z",
+    "edit_history_post_ids": [
+     "2131579017308274707"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 9,
+       "id": "18230195",
+       "start": 0,
+       "username": "ctindale"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "x.com/thehonestlypod…",
+       "end": 33,
+       "expanded_url": "https://x.com/thehonestlypod/status/1866483590243999796?a=DdcKScSWYe6aZLZ7AI0&s=20",
+       "start": 10,
+       "url": "https://t.co/hl5sQj6GPg"
+      }
+     ]
+    },
+    "id": "2131579017308274707",
+    "referenced_tweets": [
+     {
+      "id": "1866483590243999796",
+      "type": "quoted"
+     },
+     {
+      "id": "2131575650498879969",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@ctindale https://t.co/hl5sQj6GPg"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2131543461774196736"
+     ]
+    },
+    "conversation_id": "2131547584347230683",
+    "created_at": "2026-12-12T00:32:01.000Z",
+    "edit_history_post_ids": [
+     "2131547584347230683"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/vChXoCyEXv",
+       "end": 303,
+       "expanded_url": "https://x.com/shellenberger/status/2131547584347230683/video/1",
+       "media_key": "13_2131543461774196736",
+       "start": 280,
+       "url": "https://t.co/vChXoCyEXv"
+      },
+      {
+       "display_url": "x.com/shellenberger/…",
+       "end": 327,
+       "expanded_url": "https://twitter.com/shellenberger/status/2131458402195026037",
+       "start": 304,
+       "url": "https://t.co/NtHng6u9to"
+      }
+     ]
+    },
+    "id": "2131547584347230683",
+    "note_tweet": {
+     "text": "For the second time in less than a week, Obama today called for sweeping government control of social media and AI:\n\n— He blames tech for making people too skeptical of authority. \"It makes it harder to get people to listen to government on things like vaccines.\" \n\n— Obama calls for changing section 230 so governments control social media algorithms, which determine what is seen and goes viral online. \"We are going to have to tackle our media and information systems so that... we don't just have a knee-jerk mistrust of our institutions.\"\n\n— Obama explicitly calls for governments action so AI is \"constrained and controlled and democratized.\"\n\nHe does so in his typical folksy fashion. Obama delivers his remarks as though he's speaking off-the-cuff. But it's clear that he has chosen his words very carefully. And through it all he is is careful to constantly claim he's a \"free speech absolutist,\" which is an obvious lie offensive to everyone's intelligence. \n\nAll of this strongly suggests Democrats are laying the groundwork for a renewed attack on free speech. Just as Obama laid the groundwork for the DHS \"Disinformation Governance Board\" by giving a speech at Stanford six days earlier, he's preparing the groundwork for something truly alarming and terrifying. \n\nStay vigilant, everyone."
+    },
+    "referenced_tweets": [
+     {
+      "id": "2131458402195026037",
+      "type": "quoted"
+     }
+    ],
+    "text": "For the second time in less than a week, Obama today called for sweeping government control of social media and AI:\n\n— He blames tech for making people too skeptical of authority. \"It makes it harder to get people to listen to government on things like vaccines.\" \n\n— Obama calls https://t.co/vChXoCyEXv https://t.co/NtHng6u9to"
+   },
+   {
+    "conversation_id": "2131167879366353247",
+    "created_at": "2026-12-11T22:35:46.000Z",
+    "edit_history_post_ids": [
+     "2131518331781894395"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 9,
+       "id": "18230195",
+       "start": 0,
+       "username": "ctindale"
+      }
+     ]
+    },
+    "id": "2131518331781894395",
+    "referenced_tweets": [
+     {
+      "id": "2131518099350286691",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@ctindale I'm very much in favour of open source but this tech won't stop getting better faster."
+   }
+  ]
+ }
+}

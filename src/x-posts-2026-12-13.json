@@ -1,0 +1,169 @@
+[
+ {
+  "conversation_id": "2131841411117158420",
+  "created_at": "2026-12-12T19:59:34.000Z",
+  "edit_history_post_ids": [
+   "2131841411117158420"
+  ],
+  "entities": {
+   "urls": [
+    {
+     "display_url": "x.com/jkylebass/stat…",
+     "end": 301,
+     "expanded_url": "https://twitter.com/jkylebass/status/2131753605438792024",
+     "start": 278,
+     "url": "https://t.co/bCVlCKdERm"
+    }
+   ]
+  },
+  "id": "2131841411117158420",
+  "note_tweet": {
+   "text": "War of the US wants it . What I expect is a puzzle  that China set the U.S. to solve , a blockade that can’t be broken without a full blown attack , and an attack that has consequences that might not cure the blockade . \n\nThe bigger blockade is the one that would happen to the U.S. , right across key supply chains . Blockading Chinese supplies of  essential medicine would result in over 2m deaths if it last 12 months ."
+  },
+  "referenced_tweets": [
+   {
+    "id": "2131753605438792024",
+    "type": "quoted"
+   }
+  ],
+  "text": "War of the US wants it . What I expect is a puzzle  that China set the U.S. to solve , a blockade that can’t be broken without a full blown attack , and an attack that has consequences that might not cure the blockade . \n\nThe bigger blockade is the one that would happen to the https://t.co/bCVlCKdERm",
+  "url": "https://x.com/i/status/2131841411117158420"
+ },
+ {
+  "conversation_id": "2131766645257605424",
+  "created_at": "2026-12-12T15:02:29.000Z",
+  "edit_history_post_ids": [
+   "2131766645257605424"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 19,
+     "id": "117619579",
+     "start": 3,
+     "username": "MilesFranklinCo"
+    },
+    {
+     "end": 119,
+     "id": "18230195",
+     "start": 110,
+     "username": "ctindale"
+    }
+   ]
+  },
+  "id": "2131766645257605424",
+  "referenced_tweets": [
+   {
+    "id": "2131749540193529916",
+    "type": "reposted"
+   }
+  ],
+  "text": "RT @MilesFranklinCo: Is America’s debt burden setting the stage for a global financial crisis?\n\nCraig Tindale @ctindale warns that the U.S.…",
+  "url": "https://x.com/i/status/2131766645257605424"
+ },
+ {
+  "conversation_id": "2131594266375852375",
+  "created_at": "2026-12-12T04:25:14.000Z",
+  "edit_history_post_ids": [
+   "2131606275922509991"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 10,
+     "id": "981179219207213057",
+     "start": 0,
+     "username": "p_ferragu"
+    }
+   ]
+  },
+  "id": "2131606275922509991",
+  "referenced_tweets": [
+   {
+    "id": "2131594266375852375",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@p_ferragu Not embargoed in this countries yet",
+  "url": "https://x.com/i/status/2131606275922509991"
+ },
+ {
+  "conversation_id": "2131575650498879969",
+  "created_at": "2026-12-12T02:57:41.000Z",
+  "edit_history_post_ids": [
+   "2131584244724228164"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 14,
+     "id": "1783693130857943041",
+     "start": 0,
+     "username": "Andre_McBagel"
+    }
+   ]
+  },
+  "id": "2131584244724228164",
+  "referenced_tweets": [
+   {
+    "id": "2131579017308274707",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@Andre_McBagel Exactly they see themselves as the unimpeachable moral vanguard so there are no limits in authoritarian control in pursuit of their ideology",
+  "url": "https://x.com/i/status/2131584244724228164"
+ },
+ {
+  "conversation_id": "2131575650498879969",
+  "created_at": "2026-12-12T02:23:32.000Z",
+  "edit_history_post_ids": [
+   "2131575650498879969"
+  ],
+  "entities": {
+   "urls": [
+    {
+     "display_url": "x.com/shellenberger/…",
+     "end": 299,
+     "expanded_url": "https://twitter.com/shellenberger/status/2131547584347230683",
+     "start": 276,
+     "url": "https://t.co/owk5wRzwDy"
+    }
+   ]
+  },
+  "id": "2131575650498879969",
+  "referenced_tweets": [
+   {
+    "id": "2131547584347230683",
+    "type": "quoted"
+   }
+  ],
+  "text": "Blames tech for making people skeptical about things like “vaccines” \n\nThis is the new era of the authoritarian left . It’s centralised control over what can be heard , indistinguishable from big brother , an authoritarian state empowered to suppress skeptics of  the state . https://t.co/owk5wRzwDy",
+  "url": "https://x.com/i/status/2131575650498879969"
+ },
+ {
+  "conversation_id": "2131167879366353247",
+  "created_at": "2026-12-11T23:27:50.000Z",
+  "edit_history_post_ids": [
+   "2131531433223319946"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 14,
+     "id": "1862098470695309312",
+     "start": 0,
+     "username": "realsebsocial"
+    }
+   ]
+  },
+  "id": "2131531433223319946",
+  "referenced_tweets": [
+   {
+    "id": "2131518331781894395",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@realsebsocial Yes but they are about to be surrounded by congressional regulatory friction which changes the total cost of ownership completely , anthropic helped draft the legislation.",
+  "url": "https://x.com/i/status/2131531433223319946"
+ }
+]
