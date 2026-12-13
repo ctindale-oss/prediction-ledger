@@ -1,0 +1,166 @@
+[
+ {
+  "conversation_id": "2132096950971580632",
+  "created_at": "2026-12-13T15:05:27.000Z",
+  "edit_history_post_ids": [
+   "2132129782548795877"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 10,
+     "id": "1221536641535348743",
+     "start": 0,
+     "username": "aki_cheta"
+    }
+   ]
+  },
+  "id": "2132129782548795877",
+  "in_reply_to_user_id": "1221536641535348743",
+  "referenced_tweets": [
+   {
+    "id": "2132107689043914847",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@aki_cheta I did",
+  "url": "https://x.com/i/status/2132129782548795877"
+ },
+ {
+  "attachments": {
+   "media_keys": [
+    "3_2131979415852834816"
+   ]
+  },
+  "conversation_id": "2132096950971580632",
+  "created_at": "2026-12-13T12:55:00.000Z",
+  "edit_history_post_ids": [
+   "2132096950971580632"
+  ],
+  "entities": {
+   "urls": [
+    {
+     "description": "Why America can’t keep manufacturing bond buyers, and why I expect a crisis in 2027–28.",
+     "display_url": "ctindale.substack.com/p/the-us-treas…",
+     "end": 269,
+     "expanded_url": "https://ctindale.substack.com/p/the-us-treasurys-day-of-reckoning",
+     "images": [
+      {
+       "height": 800,
+       "url": "https://pbs.twimg.com/news_img/2132096995779387392/rd8Wieb8?format=jpg&name=orig",
+       "width": 1600
+      },
+      {
+       "height": 150,
+       "url": "https://pbs.twimg.com/news_img/2132096995779387392/rd8Wieb8?format=jpg&name=150x150",
+       "width": 150
+      }
+     ],
+     "start": 246,
+     "status": 200,
+     "title": "The US Treasury’s Day of Reckoning",
+     "unwound_url": "https://ctindale.substack.com/p/the-us-treasurys-day-of-reckoning",
+     "url": "https://t.co/5Qm74eET8m"
+    },
+    {
+     "display_url": "pic.x.com/LXgKTnNHdo",
+     "end": 293,
+     "expanded_url": "https://x.com/ctindale/status/2132096950971580632/photo/1",
+     "media_key": "3_2131979415852834816",
+     "start": 270,
+     "url": "https://t.co/LXgKTnNHdo"
+    }
+   ]
+  },
+  "id": "2132096950971580632",
+  "text": "I expect a US Treasury crisis in 2027–28.\n\nFrom June 2022 to December 2025, hedge funds’ Treasury holdings rose 96¢ for every $1 the Federal Reserve’s holdings fell.\n\nEven if every loan is renewed, who lends them the money for the next auction?\n\nhttps://t.co/5Qm74eET8m https://t.co/LXgKTnNHdo",
+  "url": "https://x.com/i/status/2132096950971580632"
+ },
+ {
+  "conversation_id": "2131897774887075911",
+  "created_at": "2026-12-13T01:52:57.000Z",
+  "edit_history_post_ids": [
+   "2131930343699804314"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 11,
+     "id": "24528681",
+     "start": 0,
+     "username": "aeberman12"
+    }
+   ]
+  },
+  "id": "2131930343699804314",
+  "in_reply_to_user_id": "24528681",
+  "note_tweet": {
+   "text": "It's the same in every sector; average Chilean copper grades were around 2.5% 30 years ago, and the average in 2026 is in the 0.7-9 range, which means roughly x3 times more ore needs to be processed to get the same amount of copper. Which, in turn, means x3 times more energy and acids to process, and because most of that processing happens in China, x3 times more ships\n. Other frictions occur along the way: the social charge of the Chilean government drains capital rather than reinvesting it, so mines become chronically undercapitalised."
+  },
+  "referenced_tweets": [
+   {
+    "id": "2131897774887075911",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@aeberman12 It's the same in every sector; average Chilean copper grades were around 2.5% 30 years ago, and the average in 2026 is in the 0.7-9 range, which means roughly x3 times more ore needs to be processed to get the same amount of copper. Which, in turn, means x3 times more energy and",
+  "url": "https://x.com/i/status/2131930343699804314"
+ },
+ {
+  "conversation_id": "2131575650498879969",
+  "created_at": "2026-12-13T01:04:20.000Z",
+  "edit_history_post_ids": [
+   "2131918106436202522"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 7,
+     "id": "1726172559769788416",
+     "start": 0,
+     "username": "ohPfff"
+    }
+   ]
+  },
+  "id": "2131918106436202522",
+  "in_reply_to_user_id": "1726172559769788416",
+  "note_tweet": {
+   "text": "Neo Liberal banking fincialisation  , the idea that its economically rational to offshore everything , so you can live on debt and channel wages to banks , while the manufacturing economy stagnates or collapses . That isnt capitalism its form banking mercantlism , the central banks are really operating a lobby group for bankers interest and the guise of prudence ."
+  },
+  "referenced_tweets": [
+   {
+    "id": "2131915774180970523",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@ohPfff Neo Liberal banking fincialisation  , the idea that its economically rational to offshore everything , so you can live on debt and channel wages to banks , while the manufacturing economy stagnates or collapses . That isnt capitalism its form banking mercantlism , the central",
+  "url": "https://x.com/i/status/2131918106436202522"
+ },
+ {
+  "conversation_id": "2131575650498879969",
+  "created_at": "2026-12-13T00:41:15.000Z",
+  "edit_history_post_ids": [
+   "2131912296213660016"
+  ],
+  "entities": {
+   "mentions": [
+    {
+     "end": 7,
+     "id": "1726172559769788416",
+     "start": 0,
+     "username": "ohPfff"
+    }
+   ]
+  },
+  "id": "2131912296213660016",
+  "in_reply_to_user_id": "1726172559769788416",
+  "referenced_tweets": [
+   {
+    "id": "2131909819275874349",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@ohPfff Fluid borders , mass illegal immigration , centralised global bureaucracy, gender ideology are all left",
+  "url": "https://x.com/i/status/2131912296213660016"
+ }
+]

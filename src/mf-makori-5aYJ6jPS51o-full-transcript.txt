@@ -1,0 +1,984 @@
+Full transcript: 'A Global Polycrisis Is Coming. America's Debt Is a Ticking Time Bomb | Tindale & Makori' (also titled 'U.S. Sovereign Bond Crisis Before Trump Leaves Office? | Craig Tindale & Michelle Makori'), The Real Story with Michelle Makori, Miles Franklin Media.
+Source: YouTube https://www.youtube.com/watch?v=5aYJ6jPS51o, uploaded 11 Dec 2026, duration 4685 s (1:18:05).
+Retrieved 13 Dec 2026 (Sydney) with yt-dlp 2026.08.19, player_client=ios, --ignore-no-formats-error: YouTube English auto-generated captions (en-orig, json3). Raw captions: mf-makori-5aYJ6jPS51o-full.en-orig.json3 (sha256 537b5d1a8b3dd62097d03cf56241951572627040d9dcd6e9eca42ae9cdf159e8).
+Machine captions: no speaker labels beyond '>>' speaker-change marks; names and numbers may be misheard (e.g. 'Lifer' = Laffer, 'Walsh'/'Vought' = Warsh/Vought, 'percent' = Bessent). Not human-checked.
+Timestamps are [hh:mm:ss] from the start of the video.
+
+[00:00:00] So, I think we've got a sovereign bond issue coming up in Trump's term. I think
+[00:00:05] we've got a bond crisis coming. It maybe not 27, it might be 28, but it's going
+[00:00:10] to come to the fore. The traditional bond buyers, countries and people, who
+[00:00:14] bought US bonds for the last 40 years have left the building. They're already
+[00:00:19] not coming back. [music] Higher yields don't seem to be attracting them back.
+[00:00:23] So, you've got these kind of synthetic manufactured buyers. [music] And now,
+[00:00:27] obviously that's probably okay for a short while, but as the as that trend
+[00:00:31] continues, you end up in a crisis because you end up with synthetic
+[00:00:36] artificial buyers, whether it be these hedge funds or whether it be the Fed
+[00:00:40] itself. Debt is a basically a claim on the future. Our future now is well and
+[00:00:45] truly claimed by our previous debt. [music] We all know that instinctively,
+[00:00:49] intuitively. And so, there has to be a reckoning with that. And here comes the
+[00:00:54] reckoning. How do you re-industrialize if you keep raising interest rates for
+[00:00:58] the industrial companies? That's how they de-industrialize. The Feds
+[00:01:02] basically de-industrialized America by having these, I guess, consumption
+[00:01:07] weighted policies, a polycrisis where you've got a number of crises coming at
+[00:01:12] the same time. It creates a need to um reform the whole system. And so you end
+[00:01:17] up with a new Bretton Woods. I think we're at one of those pivot points in
+[00:01:21] human history where everything changes really fast.
+[00:01:25] >> If we do have this sovereign bond crisis within [music] the next two years, walk
+[00:01:33] us through what that actually looks like. What happens
+[00:01:39] to the dollar? What happens to the stock market? What happens to treasury yields?
+[00:01:43] What happens to the average [music] American?
+[00:01:50] >> This is [music] the real story with Michelle Makori.
+[00:01:56] >> Hello, I'm Michelle Makori. [music] You are watching The Real Story. Thank so
+[00:02:00] much for joining us. The US Fed is ending 2026 with another [music]
+[00:02:05] interest rate hike and signaling further increases in 2027.
+[00:02:10] The Fed raised interest rates by 25 basis points, bringing its benchmark
+[00:02:14] rate to a range of 4 to 4.25% marking the second rate hike this year.
+[00:02:21] Now, the Fed's latest projections point to further monetary tightening in 2027,
+[00:02:26] even as it raises its economic growth forecasts. Fed Chair Kevin Warsh remains
+[00:02:31] focused on bringing inflation under control despite pressure from President
+[00:02:36] Trump to lower borrowing costs. But is the Federal Reserve making a
+[00:02:41] dangerous mistake? Could it be tightening into a slowdown? Could
+[00:02:46] raising interest rates actually contribute to higher inflation by
+[00:02:49] discouraging investment in the very industries that America needs to expand?
+[00:02:55] And what does keeping borrowing costs elevated mean for America's amounting
+[00:02:59] debt burden and the stability of the global financial system? Well, my next
+[00:03:04] guest argues that we are approaching the limits of an economic model that has
+[00:03:09] dominated the Western world for decades with potentially profound consequences
+[00:03:14] for investors. He warns that the sovereign bond market
+[00:03:18] is considerably more troubled than most investors realize, that America faces
+[00:03:23] enormous structural challenges in rebuilding its industrial economy, and
+[00:03:28] that even the era of passive investing in the equity markets may be approaching
+[00:03:33] its end. Joining me is Craig Tindale. He is an
+[00:03:37] Australian private investor, economic researcher, and tech industry veteran
+[00:03:42] with over four decades of experience. His research into Western
+[00:03:46] deindustrialization, China's dominance of global
+[00:03:49] manufacturing supply chains, and the strategic importance of physical
+[00:03:54] resources has attracted a lot of attention in financial circles and in
+[00:04:00] the Trump White House itself, to the Financial Times. Craig, welcome to the
+[00:04:05] Real Story. >> Thank you for having me, Michelle.
+[00:04:09] >> Excited to talk to you, and we've got a lot of ground to cover, Craig, including
+[00:04:13] how apparently you're influencing the Trump administration's thinking and
+[00:04:18] policies, at least according to the Financial Times. But before we get to
+[00:04:21] that, Craig, let's start with the Fed. We've had another interest rate hike.
+[00:04:24] We've heard from Kevin Warsh. We've had an update from on the Fed's expectations
+[00:04:29] for inflation and interest rates going into 2027.
+[00:04:34] What are your biggest takeaways? What stood out to you? What do you think we
+[00:04:37] should be taking away from this? >> I think it's a mistake. Um, I think it's
+[00:04:43] akin to the 2008 rate raise uh that the European Central Bank did um in 2008.
+[00:04:51] Um, you know, if you look at the bond market's expectations of inflation, and
+[00:04:57] we normally do this by measuring the two-year bond by the inflation adjusted
+[00:05:02] two-year bond. So they um they call that the two-year
+[00:05:06] adjusted inflation bond is called the tips. And the the two-year bond is is
+[00:05:11] what it is. The difference between the two-year and the five-year, when those
+[00:05:15] comparisons make, um is uh about 1.8 for the two-year and about 10.1 for the for
+[00:05:22] the five-year. So we're not seeing any um we're not seeing any bond market uh
+[00:05:29] uh prediction of inflation at all. We've got, you know, I think it's a
+[00:05:35] I think it's a a supply chain issue that's going to pass, and I think
+[00:05:39] they're tightening at the wrong time and they're reading the the signs wrong. Um,
+[00:05:44] if you go further into the inflation numbers, um they're uh they're they're
+[00:05:49] they're particularly related to the supply chains. You know, uh uh
+[00:05:55] transport's up by 8.1%. Most of that, 14% is uh is is airlines
+[00:06:03] and and air travel. Um, but mobility is is up there too near 10% and it's all
+[00:06:09] based, you know, of course, when those prices go up, it's usually it's usually
+[00:06:13] uh it's usually uh fuel. And that that's exactly what's happened
+[00:06:18] and that's gone through in a number of areas. Um we've had uh you know, we've
+[00:06:25] had supply chain disruptions. Everyone focuses on Hormuz for oil, but there are
+[00:06:29] a lot more other things that went through Hormuz than just oil. There are
+[00:06:33] a lot of petrochemicals, sulfuric acid, uh naphtha that goes into plastics. So,
+[00:06:39] you know, it has a wash effect through the economy and when that's corrected,
+[00:06:43] the wash effect, you know, will adjust back. So I don't see how um I guess
+[00:06:50] sitting on the chest of consumers is going to change the prices of anything
+[00:06:54] and I I I think that's their mistake. I I think the prices will adjust if and
+[00:06:59] when the the the emergency or the the crisis moves forward, you know, when
+[00:07:05] Iran's solved, if it gets solved, um prices will come back to normal. So I
+[00:07:09] think I think they're being a bit heavy-handed. Um I don't think they're
+[00:07:12] looking at normal uh inflation measures. They're looking at the ones they want to
+[00:07:17] look at. And it just serves to deindustrialize what they're what we're
+[00:07:21] already trying to do. Um, you know, to to to reindustrialize
+[00:07:25] the economy and, you know, higher interest rates aren't good for
+[00:07:29] reindustrialization. I I think, uh, Judy Shelton made a good point that, you
+[00:07:34] know, when, um, prices go up, sometimes the appropriate measure is to, uh, is is
+[00:07:42] is to lower the cost of capital so people can build things cheaper or build
+[00:07:47] more of them, so prices go down. Um
+[00:07:50] >> Supply side economics. >> Yeah.
+[00:07:53] >> I a supply side economics uh uh Art Laffer certainly a a proponent of that.
+[00:08:00] We'll get into that, but I just want to focus a little bit on what you said here
+[00:08:03] because it sounds like you're making a similar argument as David Zervos is that
+[00:08:07] the Fed may be misinterpreting the inflationary effects of the geopolitical
+[00:08:12] events and supply chain disruptions. So you're saying raising rates is not going
+[00:08:18] to address that issue. I mean, inflation is real. Consumers are experiencing very
+[00:08:25] real inflation, and this inflation started well before the Strait of Hormuz
+[00:08:31] and the Iran conflict. Uh that only exacerbated the problem. But what is the
+[00:08:37] correct way then to be tackling this inflation?
+[00:08:41] >> Well, I I'm to be controversial, it's interesting. Lifer um has been to see uh
+[00:08:47] the Fed because you know they have an open diary. He's been there four times.
+[00:08:51] Um so it's interesting. He's uh he's he's one of the the central thinkers, I
+[00:08:57] I think, uh at least as far as the diaries are concerned in Fed thinking uh
+[00:09:01] in Treasury thinking. Um I think I think the appropriate
+[00:09:06] response is to get prices under control, you need to you need to get uh your
+[00:09:11] reindustrialization going. You need to lower prices by producing things rather
+[00:09:16] than lowering prices by, you know, raising the cost of credit. Um because
+[00:09:21] credit and and capital is the way that you you you build things again.
+[00:09:26] And we're at the end of this the uh financialization cycle, you know, the
+[00:09:31] the ability it's it's it it's got a hard ceiling. The ability of the economy to
+[00:09:36] service more and more and more debt eventually has a a long tail. It has a a
+[00:09:41] tail of, you know, probably takes 20 or 30 years to take effect, but you know,
+[00:09:46] we're there. >> So, you know, it it it's interesting
+[00:09:52] because you have the conventional thinking and that is by raising interest
+[00:09:56] rates, the Fed can reduce demand, slow spending, and bring inflation under
+[00:10:01] control. That's the conventional thinking. But as it sounds like, there's
+[00:10:04] another side to that equation, which again is the supply side. Higher
+[00:10:08] interest rates also the cost of financing uh refineries,
+[00:10:14] manufacturing facilities, power plants and and other productive infrastructure.
+[00:10:18] So if businesses are discouraged from investing in additional production, that
+[00:10:23] potentially creates more supply constraints and higher prices further
+[00:10:27] down the line. That sounds to me like what you're saying there. So you're
+[00:10:31] agreeing with President Trump that the right move at this time would be to cut
+[00:10:35] rates? >> Yeah, I think I think it's absolutely
+[00:10:38] core to everybody's uh well-being across the West, not just the US, is to get
+[00:10:45] back into producing things. Um, like what we've had since the 1990s and yes,
+[00:10:51] it's it it was traditional before then to think differently, but from the
+[00:10:55] 1990s, we had economic rationalism, we had price, uh, efficiency theory, and
+[00:11:00] you know, we decided it was better to go to China to get an iPhone or whatever,
+[00:11:05] and and the price was the only thing that mattered.
+[00:11:07] Um, but you know, that gets existential as you get further and further into the
+[00:11:13] the the late part of the cycle because you become dependent on your rivals. And
+[00:11:18] you know, people like Trench Cox and and Alexander Hamilton, you you know, two of
+[00:11:23] your founding fathers that don't don't get enough air as airing as far as their
+[00:11:28] their importance thinking. Both said that the the rivals will take
+[00:11:33] advantage of you if you if you if you don't manufacture your own goods. And
+[00:11:37] it's just common sense. You if you don't make things and you leave it all to a
+[00:11:41] rival, eventually the prices, yeah, the prices will go down for a long time and
+[00:11:46] then all of a sudden they'll go up because you've lost your price you
+[00:11:49] you've you've lost your buyer's power. You you know, you're
+[00:11:52] you're like a puppet to them. >> Mhm.
+[00:11:54] >> And so it's it's absolutely important that um this reindustrialization happens
+[00:12:00] to create balance. Um and in order to do that, you need you need capital costs,
+[00:12:05] you know, the weighted average capital costs to uh a US mine or a US
+[00:12:11] manufacturer is four or five times the capital cost that a Chinese manufacturer
+[00:12:16] pays. So they can't compete. It's, it's like it, it's impossible. And you know,
+[00:12:21] we, I, I mentioned before the, the, the um, the, the rules, the, the BIS, the
+[00:12:28] Bank of International Settlement rules, um, under Basel III, have basically
+[00:12:34] required the banks to put away, um, you know, three or four times more capital,
+[00:12:40] um, for an industrial loan as it does a, a consumer loan.
+[00:12:46] Um and a and a and a real estate loan. So, what we're doing is we're
+[00:12:51] handicapping the industrial side of the economy economy, the material side of
+[00:12:56] the economy in favor in in favor of the financial side of the economy.
+[00:13:01] I I break it into two ledgers, you know, the financial ledger and the which is,
+[00:13:06] you know, financial and paper claims and the material ledger, which is, you know,
+[00:13:10] traditional things like, you know, making cars and, you know, mining copper
+[00:13:14] and and doing those kind of things. Um now what's happened is eventually if
+[00:13:19] you don't industrialize at all and you get to a point and you have this
+[00:13:24] bifurcation that happens where your your your financial economy um can't buy the
+[00:13:30] materials it needs to survive. And that that then inflation really does happen
+[00:13:35] because you haven't got any control over the prices. All you've got is control
+[00:13:40] over the consumption side. It's it's it's weighted too strongly on trying to
+[00:13:45] manage the economy from the consumer side um and centrally manage the the the
+[00:13:51] the consumer and the household balance sheet rather than, you know, having a
+[00:13:56] more balanced economy and having a more balanced society, too.
+[00:14:00] >> All right, before we continue the conversation with Craig, I'd just like
+[00:14:03] to take a moment to thank all of you for watching and supporting the show. If you
+[00:14:08] are enjoying these conversations, and I sincerely hope that you are, please
+[00:14:12] subscribe, give us a like, and share our content. And if you prefer to listen,
+[00:14:17] our episodes are also available on Apple Podcasts and Spotify. I would also like
+[00:14:23] to thank my partners at Miles Franklin, one of the most trusted and respected
+[00:14:27] names in the precious metals industry for nearly four decades.
+[00:14:32] In these increasingly volatile and uncertain times, there is a lot to be
+[00:14:37] said for owning tangible real assets that have stood the test of time.
+[00:14:43] If you're looking to diversify your portfolio, preserve your wealth, and
+[00:14:47] protect your purchasing power with physical gold and silver, there's an
+[00:14:51] experienced team at Miles Franklin that can help you explore your options and
+[00:14:56] make informed decisions based on your personal financial goals.
+[00:15:00] You can reach them at info@milesfranklin.com
+[00:15:02] or the number below. All right, back to the conversation with Craig.
+[00:15:07] >> Um, you know, these types of Go on. >> I No, to to your point, uh this is what
+[00:15:15] you wrote about, the strategic mistake of the past three decades. In December
+[00:15:19] 2025, you published an essay titled The Return of Matter, Western Democracies'
+[00:15:25] Material Impairment, which, according to the Financial Times, attracted attention
+[00:15:31] in the White House. And your central argument is that
+[00:15:34] Western economies spent decades prioritizing intellectual property,
+[00:15:38] financial instruments, and software, while assuming that physical industrial
+[00:15:43] production could be outsourced cheaper without significant strategic
+[00:15:48] consequences. Explain the magnitude of that mistake
+[00:15:52] and why you think we're reaching a turning point and whether, as the
+[00:15:56] Financial Times eludes, you think the Trump administration
+[00:16:01] is uh taking this into consideration, especially with this push to onshore
+[00:16:06] manufacturing and gain a strategic foothold of natural
+[00:16:10] resources. >> Yeah, well, I I I'll I'll give you some
+[00:16:14] statistics. 98% of rare earths are
+[00:16:19] and and produced in um in China. Um everything else, all 23 categories of
+[00:16:26] rare earths, or sorry, critical medical metals, um but also the chemicals, um
+[00:16:33] the gases, all the things you need to industrialize society comes from China.
+[00:16:38] Um or comes from somewhere else. You know, it's it's up over 80% for
+[00:16:42] everything. Um and then, you know, you get the derivative um metals as well.
+[00:16:48] So, for instance, you know, most 70% of global silver comes from um uh refining
+[00:16:55] copper, zinc, and lead. You know, it's a byproduct. Um for instance, gallium
+[00:17:00] comes out from um um refining um bauxite into aluminum. Um so
+[00:17:08] you've got all these derivative um metals that we used to just ship to
+[00:17:13] China and and buy off them. And now they have control of anything everything.
+[00:17:18] Now, if they want to if they want to um stop this, they we're on the the whole
+[00:17:23] West is on a licensing scheme at the moment and they allow us to have it at
+[00:17:27] their behest, but they're not allow us allowing to have rare earths like
+[00:17:31] neodymium or or or gallium and and things like that.
+[00:17:35] They're they're choking the industrial West and the reindustrialization.
+[00:17:40] But it it it goes further because, you know, you can't produce uh bullets,
+[00:17:46] armaments, all kinds of things without these industrial chemicals, metals, and
+[00:17:50] gases. And so um you may not even be able to
+[00:17:54] defend yourself um under under a you know, a kind of global siege condition
+[00:18:00] where you're getting all your materials off off your rival, off the one that you
+[00:18:05] want to defend yourself against. You know, there's a there's a famous the
+[00:18:09] the leader of McDonald Douglas, I forget forget his name for the moment. You
+[00:18:13] know, his first uh comment, you know, three years back when these restrictions
+[00:18:19] started to happen on the on behalf of the US said, oh we won't be able to
+[00:18:23] produce our our our defense weapons without China. And it's like, you know,
+[00:18:28] common sense says, you know, isn't that silly? You the the the rival, you you're
+[00:18:34] relying on the rival. And this this goes to India and all kinds of countries.
+[00:18:38] India can't defend itself either. It relies 100% on most of the critical
+[00:18:43] metals. So it's not just US, it's global.
+[00:18:47] >> You know, we've had, uh, Luke Groman on the show, and I may be misquoting him,
+[00:18:50] but he says, you know, the dollar is based, is backed by the full faith and
+[00:18:54] credit of the US government, which ultimately means the US military, which
+[00:18:59] is ultimately reliant on China to produce, uh, the weapons that gives it
+[00:19:04] its strength in order to back the dollar. And uh I get the importance of
+[00:19:09] uh this push to onshore manufacturing and to secure access to critical
+[00:19:14] minerals. And we've seen the Trump administration place considerable
+[00:19:17] emphasis on that. Um to what extent do you believe that
+[00:19:22] your research did in fact influence the thinking in Washington as the Financial
+[00:19:26] Times eludes to? >> Oh, I've I've had what I I I will be
+[00:19:32] measured in what I said, but I've I've I've had a lot of people adjacent to the
+[00:19:35] White House and a lot of people, um, you know, from the Pentagon directly, um,
+[00:19:41] you know, contact me. And you know, I'll I'll I'll leave those conversations
+[00:19:46] private, but, um, they're ongoing, and, and you know, um, they're, uh, you know,
+[00:19:51] I I I'm grateful that they find my work, um, valuable.
+[00:19:58] >> All right. Um Is it too late to turn it around?
+[00:20:04] >> Um I don't know where it's going to go. I, you know, I track these things
+[00:20:08] extensively and um you know, the Trump administration has made a lot of inroads
+[00:20:14] into turning turning the boat, so to speak.
+[00:20:18] Um and it's doing some of it diplomatically, you know, it's going out
+[00:20:22] to third party countries that used to supply China. Uh Tajikistan, I never say
+[00:20:27] it properly. There there's a new agreement with them at the moment for
+[00:20:31] for for some rare earths, um that I think will probably announce properly in
+[00:20:36] in December. So there's a whole bunch of measures
+[00:20:38] that are happening. You know, you got you're going to have recycling. Um you
+[00:20:42] know, there there's something like 240 million tons of e-waste uh kind of
+[00:20:49] thrown out every every year and they they can be recycled. But it, you know,
+[00:20:54] it's taken China 20, 30 years to get in the position of dominance they have.
+[00:20:58] You're not going to do it overnight and it's only the Trump administration that
+[00:21:02] really started to wake up to this. And and you know, he's got his detractors,
+[00:21:09] but he's also got some very good people working for them. I've spoken to them.
+[00:21:13] And um, you know, like at the end of the day, I think this is going to be ongoing
+[00:21:18] after um the the Trump administration. I think the if the Democrats
+[00:21:24] have have the next presidency, I think they'll be on the same game because they
+[00:21:28] have no choice. So, you know, I think we read too much of Trump into it and
+[00:21:34] >> Mhm. >> don't read the the realities of the
+[00:21:37] strategic situation. It's a terrible situation for the West to be in.
+[00:21:41] >> So let's bring it back to the Fed and and the current market outlook because
+[00:21:45] again, President Trump has been very vocal in calling for interest rate cuts.
+[00:21:50] I get your point that raising interest rates makes it even more difficult to
+[00:21:56] finance the kind of initiatives that are needed to bring back uh production,
+[00:22:01] manufacturing, mining for natural resources, so forth and so on.
+[00:22:05] If you were advising the Fed, if the Fed was reading something that you said, or
+[00:22:09] if you were the Fed, granted it's a bunch of people, but if you had the
+[00:22:14] authority, then what would you do right now?
+[00:22:17] >> Um I would I would uh work out either either via regulation or or or or a
+[00:22:25] special purpose laws, etc. You know, the Japanese and the Koreans are doing it.
+[00:22:31] Um they have ways of supplementing their industrial economy that allows their
+[00:22:37] their industrial economy to at least exist and expand um in inside a similar
+[00:22:45] uh central banking framework. Um, and I think it could either be on
+[00:22:50] the outside the Fed, or we can look at, you know, I guess modernizing the Fed
+[00:22:55] too. You know, the, the calculus and the way that we would we've been doing
+[00:23:01] things for, you know, 30 or 40 years, um, can be, frankly, upgraded like
+[00:23:07] everything in in this world. There's 24,000
+[00:23:09] >> But if if from from a Fed's perspective, would you say cut rates?
+[00:23:15] >> Yeah, I would. I I'd cut rates and I I would I would relax a little bit because
+[00:23:21] I think it's a supply side um crisis. Um and that supply side crisis is going
+[00:23:28] to last a while. And I don't think, you know, jumping on the chest of the
+[00:23:32] consumer who are already suffering um is going to is is actually going to be what
+[00:23:38] uh Walsh talked about is he wanted prices right and he wanted the welfare
+[00:23:42] of the workers looked after in his speech.
+[00:23:46] I don't think he's going to achieve that the way he's doing it. I just think he's
+[00:23:49] making it harder, especially the the highly borrowed mortgage holders. You
+[00:23:54] know, there there's some people that can adjust and can
+[00:23:57] can adjust their consumption, but um housing was already had already gone off
+[00:24:02] the boiler. It had already um it it already showing signs of weakness.
+[00:24:07] You've got, you know, employment's not hot. It's not hot at all. It's it's, you
+[00:24:12] know, the the the claims on um wage inflation is not hot.
+[00:24:18] You know, you all of the inflation components when you, you know, break it
+[00:24:22] all down are related to supply chain issues. Um and how do you how do you
+[00:24:28] re-industrialize if you keep raising interest rates for the industrial
+[00:24:32] companies? That's how they de-industrialize. The Fed's, you know,
+[00:24:36] basically de-industrialized America by by having these these um I guess
+[00:24:41] consumption weighted policies. Um, you know, it's all very interesting
+[00:24:47] if you can get your bread and milk um at the right price, but um, you know, if if
+[00:24:53] if you can't um run an economy without expanding your debt, without creating,
+[00:25:00] you know, I guess a consumer economy based on housing. If you can't do, you
+[00:25:04] know, if you don't can't do tradable goods, um you eventually run into a tale
+[00:25:10] that's that's horrendous. You you end up um you you you end up having to adjust
+[00:25:15] very, very hard rather than gradually adjusting. And I think we're into the
+[00:25:18] hard adjustment phase. >> What does that mean? What does that look
+[00:25:23] like, the hard adjustment phase? >> Um, I think there has to be some kind of
+[00:25:28] fiscal uh control. Um at the moment, the the the the way the bond market is
+[00:25:34] going, the the the bond buyers have gone out. The traditional bond buyers, um you
+[00:25:40] know, countries and people uh who who bought US bonds for the last, you know,
+[00:25:46] 40 years have left the have left the building. Nobody talks about the bond
+[00:25:51] vigilantes anymore because there's no bond vigilantes left. What we've got is
+[00:25:55] these um
+[00:25:59] synthetic manufactured constructs uh via hedge funds. And the hedge funds are
+[00:26:04] borrowing uh you know, 20 25 to one um um every night to to buy and they at the
+[00:26:12] moment they owe nearly $2 trillion worth of bonds. These have been the main
+[00:26:17] buyers since um 2000 and and and 22. So you've got we've got a situation where
+[00:26:24] the the the traditional bond buyers have already left the building. They're
+[00:26:27] already they're already not coming back. Lower um higher yields seem to be
+[00:26:32] attracting them back. So you'll end up with a completely government uh financed
+[00:26:37] or borrowed money financed um sovereign bond market. And it's happening in other
+[00:26:42] countries too. The US um is not just it's not not on its own. Australia has
+[00:26:49] um $150 billion of bonds still owed owned by the the central bank there. And
+[00:26:55] if you go run around all the countries, they're they're all in a similar
+[00:26:58] situation. Um so I think we've got a sovereign bond
+[00:27:03] issue coming up in Trump's term. And that's going to be interesting with
+[00:27:07] both houses on one side and Trump on the other side. Um and I I think this go on.
+[00:27:15] >> A sovereign bond issue coming up in Trump's term.
+[00:27:20] Expand on that. What does that look like? What does that mean, a sovereign
+[00:27:24] bond issue? >> Well, the manufactured hedge funds from
+[00:27:28] the Cayman Islands are the ones that took up the slack.
+[00:27:31] They didn't have hardly any bonds, um you know, go back four or five years.
+[00:27:35] And now they've got $2 trillion worth of bonds and they bought borrow money
+[00:27:40] market funds overnight, um which are pension funds and and and individuals,
+[00:27:45] etc. And they they they buy the bonds and
+[00:27:49] hold them in the Cayman Islands. And they they're our offshore holders now,
+[00:27:52] or the US offshore holders. Now, those those uh hedge funds are also buying
+[00:27:58] Australian bonds and and and gilts and UK bonds and all those
+[00:28:02] kind of things too. So we've got it's it's we've got a very large change in
+[00:28:08] the traditional market that is measurable and and identifiable and and
+[00:28:12] factual. Now, there's a limit to how much they
+[00:28:16] can borrow and how much is in those money market funds that they can expand
+[00:28:21] with. There's a point where the the Fed then has to start picking up the the
+[00:28:26] bond issuance. And then there's a point where, you know, the interest rates and
+[00:28:30] the percentage of um of of of payments that have to go out of the US budget or
+[00:28:36] or any of the Western economies budgets becomes unmanageable. Um because you've
+[00:28:42] got, you know, you've got tax receipts falling, you've got um um aging
+[00:28:48] demographics. You know, we people worried about uh people being replaced
+[00:28:52] with AI. You know, under even the worst scenario, you know, for every one person
+[00:28:58] replaced by an AI, there's three people retiring, right? Now, I don't know who's
+[00:29:02] going to look after all the old people um because there's just going to be not
+[00:29:06] be enough young people to do it. And so >> The robots.
+[00:29:09] >> Huh? [laughter] >> That's where the the robots, that's
+[00:29:12] where the AI comes in. >> Well, it it it it it may be our future.
+[00:29:16] It may be our future that somebody's spoon feeding us at 95 years old and
+[00:29:21] it's a robot. Um and I I wouldn't be surprised at all if that's the if that's
+[00:29:27] the scenario. >> But but I hear your point that we've got
+[00:29:30] a demographic change that we're not taking into account and with that a
+[00:29:35] change of uh consumer preferences and and consumer spending and keeping in
+[00:29:40] mind that 70% of US GDP is consumer spending.
+[00:29:44] Um, I, I want to bring it back to, to the bond markets. Because Craig, I don't
+[00:29:48] think the market at large is paying enough attention to the risk of a
+[00:29:53] sovereign debt crisis in 2027, 2028, which is what you're saying could
+[00:30:00] happen, given you're putting the time frame of within the Trump
+[00:30:03] administration. Now, to the casual observer, the
+[00:30:06] Treasury market still appears to be functioning, auctions are being filled,
+[00:30:11] the government is still being able to borrow, but you're saying that that
+[00:30:14] stability is now dependent on leveraged financial
+[00:30:19] players rather than genuine long-term investment demand from from other
+[00:30:24] countries. >> Yeah, that's
+[00:30:25] that's that's the fact that no one's noticed. Okay? Is that there's been a
+[00:30:30] significant um change in who are the customers buying the bonds. And that we
+[00:30:35] can measure the customers who are buying the bonds before, and we can see that
+[00:30:39] they've fallen by about 50%. And we can see that the slack has been picked up.
+[00:30:44] And it's it's hidden under uh household holders. If you look in under the
+[00:30:49] household number and then go further into it, you find hedge funds. So
+[00:30:54] there's a whole there's a there's a there's kind of like a you know, pee and
+[00:30:58] shells um trick going on where people are just looking at the bond market and
+[00:31:04] looking at the auctions and looking at the clearance and they're going, oh well
+[00:31:07] everything must be all right. But the thing is that the the bond vigilantes
+[00:31:11] left the building. They didn't want to be involved any longer. And so you've
+[00:31:15] got these kind of synthetic manufactured buyers.
+[00:31:19] Um and now obviously that's probably okay for a short while, but as as that
+[00:31:24] trend continues, you end up in a crisis because you end up with synthetic
+[00:31:29] artificial buyers, whether whether it be these uh hedge funds or whether it be
+[00:31:34] the uh whether it be the Fed itself. Um and you you walk you walk from a a a
+[00:31:40] credit-based central banking system to a fiat-based central banking system. Um
+[00:31:45] and the what's happening is you end up with fiscal dominance. Fiscal dominance
+[00:31:49] means that the the weight of the debt becomes too big for the central bank to
+[00:31:53] say no to. Um and so they have to they end up having to lower the
+[00:31:58] the cost or the or the country goes broke. And then you you end up then you
+[00:32:02] end up in a situation like we did in World War II where they have to because
+[00:32:09] the Fed's sorry, the US government's never going to go broke and none of the
+[00:32:12] other Western There's going to a a default. What
+[00:32:16] happens is you end up with financial repression. So for instance, I'll give
+[00:32:20] you a simple example. There's many of these. Um you know, in in 1942, 10% of
+[00:32:28] your wages went into war bonds. Um and that was by law. Um you you had
+[00:32:32] to pay it. Um you know, they they they took they took away gold, they took away
+[00:32:37] silver, they 500 ounces. They did a whole bunch of repression means because
+[00:32:43] the government will survive by any means it can. Um and so you end up in a
+[00:32:48] situation where if it's not fixed early, it it becomes fixed hard later. So
+[00:32:54] they'll they'll, you know, you could end up in a situation where they they they
+[00:32:58] take a certain percentage of pension funds, a certain percentage of of your
+[00:33:02] wages or you you know, there's all any number of of of capital targets they can
+[00:33:08] aim at.
+[00:33:11] >> So if you were to say what the biggest risk that perhaps the
+[00:33:15] market is going into 2027, would it be the sovereign bond crisis?
+[00:33:22] What would it be? What is the biggest risk that the market is underestimating
+[00:33:25] going into 2027? >> I think it's probably geopolitical. I
+[00:33:30] don't, you know, I I think the Chinese are looking dangerous around Taiwan and
+[00:33:34] I don't think um uh Trump would give it away and I don't think the next
+[00:33:39] president will too. There's too many strategic issues that, you know, that's
+[00:33:43] the future of AI. If if Xi Jinping wants his chips, he can just go take the whole
+[00:33:48] island and and produce them himself. So I think that's the the major danger.
+[00:33:53] The the the second part of it is is this bond crisis is, you know, how you going
+[00:33:59] to pay for it? If you can if you can't find buyers for the bonds, um how you
+[00:34:03] going to pay for it? And you've got it's all coming at a very bad time. You know,
+[00:34:07] we talk about demographics. People are going to pay less tax because they're
+[00:34:10] old. They're going to consume less. So a 95 year old buys health. And a 75 year
+[00:34:16] old probably buys travel, you know, they you get those different things. And as
+[00:34:20] the aging population goes, you have a fall off in tax receipts, you have a
+[00:34:24] fall off in consumption, like you mentioned, 70% of the economy is is
+[00:34:28] consumption. And so you end up with less demand for
+[00:34:33] basically the government debt. But what's more importantly, you you end up
+[00:34:37] with the passive investment um flow that we, you know, most people know about,
+[00:34:42] you know, the the wages are automatically deducted that put into um
+[00:34:47] passive funds. Um that reverses too because of demographics and that
+[00:34:52] reverses about 2031. If you look at Mike Green's, I think
+[00:34:56] it's a bit um a little bit later about 20 2032, 33. And you start getting these
+[00:35:03] things layered on each other because as people realize that there's going to be
+[00:35:07] less consumption, there's going to be less businesses to service that
+[00:35:10] consumption. It it it kind of all piles in on each
+[00:35:14] other. So the five-year investment outlook because, you know, you don't
+[00:35:18] have to wait till 2033 to to reverse or 2031.
+[00:35:23] Um it it it it'll reverse before then because of people's expectations. So you
+[00:35:28] get you get a very difficult financial situation where the financialization
+[00:35:34] economy that that the Fed created and the and the the neoclassical uh
+[00:35:39] economists created um has to be reversed. And so, you know, those claims
+[00:35:45] can't be not all those claims can be paid paid for.
+[00:35:48] You know, the the the level of um zombie bonds in the commercial side is is
+[00:35:54] ludicrous. It's it's the highest it's ever been.
+[00:35:59] >> So it's particularly interesting uh when we're talking about the sovereign bond
+[00:36:04] issue and I'll get back to the passive investing and what the consequences of
+[00:36:09] that winding down could be because that is a very interesting point to touch on.
+[00:36:12] But I want to revisit a warning from former Treasury Secretary Hank Paulson.
+[00:36:19] He was the guy at the helm of the Treasury during the 2008 financial
+[00:36:23] crisis. And we covered this on the show earlier
+[00:36:26] because Paulson warned that the United States needs to have what he described
+[00:36:32] as a break the glass emergency plan describing a very similar situation to
+[00:36:38] what you've just laid out. Let's listen to what he had to say and let's play
+[00:36:42] that Hank Paulson soundbite. >> This crisis is different, right? If it
+[00:36:47] it when you hit the wall and you're trying to issue treasuries and the Fed
+[00:36:52] is the only buyer and the prices of of the treasuries are going down, interest
+[00:36:56] rates are up, that's a dangerous thing. And so I what the thing I am talking
+[00:37:01] about now is we we know, people say, when are you going to hit the wall? I
+[00:37:07] obviously don't know. It's impossible to know. But the law of economic gravity,
+[00:37:12] you're you're not going to know that. So, and when we hit it, it will be
+[00:37:16] vicious. So we have to prepare for that eventuality.
+[00:37:19] And I think we need an emergency break the glass plan which is targeted and
+[00:37:26] short-term on the shelf so it it's ready to go when what what when we hit the
+[00:37:33] wall.
+[00:37:35] >> So, given what you just outlined and what we heard from Hank Paulson again,
+[00:37:40] the head of the Treasury during the 2008 financial crisis, how close do you think
+[00:37:45] we are to actually needing that emergency plan?
+[00:37:50] And what do you think that plan would have to entail, Craig?
+[00:37:54] >> Well, I think the plan's already being made. Right? You've got
+[00:37:57] you've got some pretty interesting characters um in Treasury and the Fed at
+[00:38:02] the moment. You've got Paul Winfree, who's, you know, Project 2025. He's on
+[00:38:08] the on the Fed side of things. And you've
+[00:38:10] got Judy Shelton on the um has become counselor for the for the Treasury and
+[00:38:16] so has um
+[00:38:20] David um Zervos. Um now, you know, it it smacks of you
+[00:38:26] you wouldn't employ Shelton unless you were trying to make a plan that, you
+[00:38:31] know, Paulson was just mentioning. Like, we can all see it happening if you
+[00:38:35] understand the bond market and followed it, you know, long enough, you you
+[00:38:39] understand that there's a there's a a crisis coming. Um Paulson's right. It's
+[00:38:45] impossible to predict. Um I reckon that their current way of synthetically
+[00:38:52] buying runs out next year or the year after. Um and I think I can prove that
+[00:38:57] because I've got the data and I'll be publishing that data.
+[00:39:00] Um but you know, do they come up with another synthetic buyer? You know, he
+[00:39:05] mentioned just then, um if the only person buying is is is the uh is the
+[00:39:11] Fed, um that's exactly what will happen. And um you know, you've got a a
+[00:39:16] shrinkage of of traditional buyers and and um this synthetic buying
+[00:39:21] happening already. Um so, you know, I think Paulson's talking exactly what I'm
+[00:39:26] talking about. Um and
+[00:39:29] >> I I want to focus on that timeline though, because he says he can't
+[00:39:33] predict. It sounds to me as though you have a pretty good idea as to when we
+[00:39:39] will need this break the glass in case of emergency plan. You said that the
+[00:39:42] >> I I personally think >> Go on.
+[00:39:45] >> I think it's I think it's in Trump's term.
+[00:39:48] I I I and I I I I think that because um the way
+[00:39:54] they're borrowing the money, the hedge funds at the moment, um goes into
+[00:39:58] shortage um you know, sometime next year. So, you know, add another year.
+[00:40:04] Um, you know, they they they might be able to kind of dance around it a little
+[00:40:07] bit, but if the hedge funds can't continue to buy at the level they're
+[00:40:12] buying and the and the um the taxation receipts keep falling and all the things
+[00:40:18] that I mentioned before, I don't think I don't think I don't think there's a way
+[00:40:21] out. And I think the market's going to read it before it happens and that'll
+[00:40:25] accelerate it. So the expectation when people see it on the wall, you know, the
+[00:40:30] the the you know, they they get up to the coal face of it, they'll they'll
+[00:40:34] start making decisions. And that's why I think gold's gone up and I think that's
+[00:40:38] why um you know, the people are making um I guess thought thoughtful uh plans
+[00:40:45] about how they uh how they uh preserve wealth.
+[00:40:51] >> So again, just to be very clear here and recap what you're saying, you think that
+[00:40:57] within the Trump administration, we will hit that point where there are no more
+[00:41:02] bias for solving. >> Yeah, like Paul like Paulson said, you
+[00:41:06] we'll have to break the glass. Whatever the plan is, right? You know, um Judy
+[00:41:12] Shelton said uh I can't say much because I've been told not I can't I can't speak
+[00:41:17] about work, but there's a lot going on both here and overseas. And um you know,
+[00:41:24] the the buckle up. I call it buckle up duty because
+[00:41:29] >> I think I think we have that sound bite from from Judy Shelton uh saying buckle
+[00:41:33] up. >> My own final observation
+[00:41:38] is that things are getting plenty interesting out there,
+[00:41:42] both at home and abroad.
+[00:41:46] So buckle up. >> Right. Um there she was making that
+[00:41:53] speech, I believe about 3 weeks ago or so.
+[00:41:58] You point out the fact that it's no coincidence that she has joined the
+[00:42:03] Treasury. We know that she is a big proponent of sound money of some kind of
+[00:42:09] reintegration of gold into the system. Could that be some kind of break the
+[00:42:16] glass in case of emergency plan? Could that be it? Some late
+[00:42:19] >> Well, you can you can if you if you if you revalue the
+[00:42:23] gold, um you know, depending on what what you revalued at, you could extend
+[00:42:29] it. I think it's it's the gold is valued at $44 or something an ounce at the
+[00:42:33] moment. And if you could revalue it at say 5,000
+[00:42:37] or 10,000 or even three and a half thousand wherever it is at the moment.
+[00:42:41] Um that would buy you a few more a few more years because you've got that that
+[00:42:46] underlying promise of a physical material rather
+[00:42:50] than the promises that are currently going. So I think that works. Um I think
+[00:42:56] >> It may or >> Go on.
+[00:42:58] >> It may or it may just cause more panic. You know, if if the US comes out and
+[00:43:02] says we're going to back treasuries by gold, what bigger sign do you need that
+[00:43:08] um you know, they're clear that the US dollar is no longer enough? I mean,
+[00:43:12] wouldn't that have the opposite effect on some level?
+[00:43:16] >> Well, the the complicating factor is that all the economies are the same. You
+[00:43:20] know, everyone thinks of the US dollar ending the reserve currency, but the
+[00:43:24] Australian dollar, every every single one of them is in exactly the same thing
+[00:43:28] because they've followed the the the same regime.
+[00:43:31] So you you you can't um you know, it it it's it's the long tail that we never
+[00:43:38] expected to get to and we've kicked the can down the road so many times that
+[00:43:44] we've finally got to that point where the that we can't kick it anymore. Like
+[00:43:48] even you can see them looking for new buyers in stable coin, you know, that's
+[00:43:53] the stable through the genius act. They've, they've connected the stable
+[00:43:57] coin to treasuries because they want to, they want to capture the savings of
+[00:44:02] Somalia and Nigeria and China and all the other countries, um, who want to
+[00:44:08] hold, um, treasuries outside their country because, you know, as much as
+[00:44:13] controversial as the value of the dollar is worth, it's certainly worth more
+[00:44:17] than, you know, the savings you'd have in Somalia or, or Nigeria or, or one of
+[00:44:22] the others. And so that's expanding. You know, I think percent was talking about
+[00:44:27] 3.6 trillion. Um he he he has target that at 2030. I think he's dreaming. I
+[00:44:34] think it's probably it's probably over a trillion, but so they're looking at
+[00:44:38] replacements for synthetic buyers too. You know, they're not actually synthetic
+[00:44:43] buyers, they're a kind of hybrid of a synthetic buyer in that they they're
+[00:44:47] buying it for the I guess the mobility and utility of a of a digital asset that
+[00:44:53] they can carry over borders and that's that's that's going to grow. Um but you
+[00:44:58] the it it's if I could it's a situation running out of options.
+[00:45:03] And that's why Paulson talks about breaking the glass. You know, at some
+[00:45:07] point we're going to say it it's a fire. >> So, if we do have this sovereign bond
+[00:45:17] crisis within the next two years, walk us through what that actually looks
+[00:45:23] like. What happens to the dollar? What happens to the stock
+[00:45:28] market? What happens to to the average American?
+[00:45:34] >> Well, I think I think the only way you can get rid of a debt crisis is probably
+[00:45:40] inflation. And and, you know, I'll give you an example in: In World War II, the
+[00:45:46] inflation rate was at 12 and a half percent and, the the bond rate you were
+[00:45:50] getting paid, um, I think 2.8% for your bonds.
+[00:45:55] So, you know, the gap you just had to let let let it run for a few years like
+[00:45:59] that and it was depreciated out. I think there's going to be some kind of inflate
+[00:46:05] inflate the debt away move. >> Uh-huh.
+[00:46:08] >> Um and and that's why holding hard assets like gold and silver and and the
+[00:46:14] critical metals and the and the miners is probably a better idea than certainly
+[00:46:18] holding bonds. Um and certainly, you know, share shares
+[00:46:22] are going to come come under a lot of pressure as well.
+[00:46:27] >> Do you think they come under pressure or do you have like a a crack up boom?
+[00:46:32] >> Well, it's difficult, you know, the whole prediction thing is becoming
+[00:46:36] really difficult. [laughter] >> Well, that's what we have prediction
+[00:46:40] markets for, Craig. You can make a lot of money uh these days with the likes of
+[00:46:44] Kelci and such. Everybody everybody's making predictions. You may as well make
+[00:46:47] some too. >> Well, yeah,
+[00:46:49] Well, I I I think what happens is we have a crack up. You know, I think we
+[00:46:54] have a new Bretton Woods. I think we have a gathering of the, you know,
+[00:46:58] you're either in the tent or you're outside the tent. You've probably got a
+[00:47:02] a a kind of a a smaller reserve common currency across the world of the people
+[00:47:09] are in the tent versus the people are out outside the tent.
+[00:47:13] Um I think you've got to anchor the US dollar to gold in in some way. Um you
+[00:47:19] know, it may it may not just be gold, it might be a vault of metals.
+[00:47:23] You know, I I like the idea of this $12 billion vault um and the idea that the
+[00:47:29] vault would would secure it. You know, there's all kinds of controversies about
+[00:47:33] whether the gold's really there or whether the quality of the gold is is is
+[00:47:37] sufficient in in Fort Knox. Nobody knows the answer to those those
+[00:47:42] questions. Um but yeah, you have to you have to make real money again when
+[00:47:46] unreal money fails. >> Well, what about the fact that it seems
+[00:47:51] like China's already ahead of the curve on this one at least if we look at the
+[00:47:56] fact that their central bank has been buying gold at a record levels. The
+[00:48:00] People's Bank of China is accumulating gold, and we've had analysts on the show
+[00:48:04] that think that, ultimately, China's big plan is to come out and reveal how much
+[00:48:09] gold it has and come up with some kind of currency reserve currency, if you
+[00:48:15] will linked to gold in order to dispel issues of of trust. Of course, it'll
+[00:48:20] have to deal with the capital control issue that the Yuan and Renminbi has.
+[00:48:24] But you know, how how does that fit into your picture that perhaps China and some
+[00:48:31] of its allies are already working on this plan on in the sidelines and just
+[00:48:36] waiting for the excuse to or opportunity to reveal it.
+[00:48:40] >> I think China needs a trading uh currency. Um I don't think they'll go
+[00:48:45] for a reserve currency because I I kind of separate trading currencies and
+[00:48:49] reserve currencies. You might have a a global trading
+[00:48:52] currency, but I think it'll have to be settled in gold. They're building new
+[00:48:56] vaults in Hong Kong um the very, very significant size. Um you know, I I think
+[00:49:03] people who want to trade with with them will want um I guess the the
+[00:49:09] exchangeable for gold. Um whether it becomes a full reserve
+[00:49:13] currency and capital markets are opened up, I I I doubt that. Um but I think
+[00:49:19] anyone wants to trade with China will probably have to do it the way China has
+[00:49:23] done. Like here in Australia, we've got a good
+[00:49:25] background in uh Chinese um I guess uh forcing us to use offshore yuan. Um you
+[00:49:34] know, we we started out with for for Tesco and and and then it went to Rio
+[00:49:39] Tinto and BHP. Um basically China said, well, if you want us to buy our the iron
+[00:49:46] ore and copper, you'll just have to take our currency.
+[00:49:49] Um and you know, BHP uh held out until about 6 months ago and then they gave up
+[00:49:55] because uh China went on a buyer strike. And so what happens we you we talk about
+[00:50:01] the bifurcation, the inability for your um your currency to buy the things that
+[00:50:07] you need to buy. And so I think this is kind of going to
+[00:50:10] be part of the rivalry that we see between China and the US. You know, in
+[00:50:17] in our lifetimes, I think it will continue. I, you know, to to some
+[00:50:20] extent, Trump's a distraction because people don't see what's happening as
+[00:50:25] having long longevity in the sense of they don't see the the the era of of
+[00:50:31] financial um of of the financialized economy ending and the material economy
+[00:50:37] starting. They think it's just Trump trying to raise tariffs and things like
+[00:50:41] that. Where traditionally the US had a had a big tradition um of tariffs going
+[00:50:48] up right up into the 1980s and 1990s. >> Mhm. Right.
+[00:50:52] >> Um you know, the way the America was built um was was you know, a protected
+[00:50:59] economy, a state state capitalism. You know, it's it's kind of funny that Xi
+[00:51:04] Jinping is more like Alexander Hamilton than than um than than the previous
+[00:51:10] three or four presidents of the US. Um, you know, he he believes in state
+[00:51:15] capitalism. He believes in backing your country's manufacturers and miners and
+[00:51:21] all that kind of thing. Um, we're, you know, we kind of got
+[00:51:25] captured by like a tulip mania of our time, which is, you know, the the um the
+[00:51:33] the effectiveness and the efficiency of price, that we should go to China for
+[00:51:38] our iPhones. Um, well, you know, it's probably all
+[00:51:41] right to go there for the iPhones, but for everything? And including our
+[00:51:45] defense products, including, you know, I you know, I've got I've got an article
+[00:51:50] coming out on on medicines. Um, do you know if China cut off their supply of um
+[00:51:57] medications, um you'd probably lose two million uh US citizens in the first 12
+[00:52:03] months. >> Yeah.
+[00:52:05] >> Um, now, in a war, and I, you know, I don't think they'd do that because, you
+[00:52:09] know, I'm, I'm not China hating, but if, if a war did happen over Taiwan, we got
+[00:52:15] into one, um, you know, you, I'd be surprised if you got supplied with
+[00:52:19] anything. >> Right.
+[00:52:20] >> Because the pressure that would place on the US is coercive. Um, and that's the
+[00:52:26] that's the point of holding holding those cards.
+[00:52:30] >> And and that's the point of uh onshoring manufacturing and being sovereign. And
+[00:52:34] if COVID uh taught the world anything, it's the vulnerabilities of this uh
+[00:52:38] global supply chain and global economy. Look, Craig, America clearly has lost
+[00:52:45] considerable industrial capacity. It's going to take time to build it up, even
+[00:52:49] if that's possible. But it does still possess enormous intellectual capital
+[00:52:54] and remains a leader in AI and in technology leadership.
+[00:53:01] Could And and I know that you have had an extensive uh in technology as well,
+[00:53:06] right? So, could America's technological leadership ultimately compensate for the
+[00:53:12] industrial capabilities that it's lost, especially with the significance of AI?
+[00:53:18] >> Yeah. Um well, that's what Elon's telling us, right? Elon's got robots in
+[00:53:24] every factory and robots in every household, and um, you know, if you look
+[00:53:30] at what he's actually producing at the moment, um, uh, and and you know, some
+[00:53:36] of the videos you watch, etcetera, you know, they seem to have every capability
+[00:53:40] to replace factory workers at a much cheaper rate than is currently
+[00:53:46] experienced in the labor market. And if you've got an aging population who, you
+[00:53:50] know, need their bedpans changed, etcetera, when they when they get older
+[00:53:54] in nursing homes and things, you know, if they do have those capabilities,
+[00:53:58] well, you know, that's what you're going to rely on. So, you know, to a great
+[00:54:02] extent, China became dominant in manufacturing
+[00:54:06] um because they were, you know, I guess, earnestly motivated, but also because
+[00:54:12] they had wage arbitrage. You know, I I in my career probably
+[00:54:16] outsourced 5, 6 billion dollars worth of technology to to India, for instance.
+[00:54:22] And we did that mostly, if you looked at the the numbers, we did that mostly
+[00:54:27] because the wages were lower. Now, those differentials are are
+[00:54:30] changing. Um and it and and we end up with workers um
+[00:54:37] we end up with workers on on you know, in in robotic form that are much, much
+[00:54:42] cheaper than what we we used to go to China and India for. So,
+[00:54:46] um I think I think the world's going to >> So, AI could save the day? Could could
+[00:54:50] AI save the day? >> I think AI does save the day. And that's
+[00:54:54] that's what I think is controversial at the moment is people think that this
+[00:54:58] economy can continue. And humanity's been through a lot of
+[00:55:02] changes over, you know, history's course. And sometimes it changes a lot
+[00:55:07] very, very and we're we're just about to see that. Um, you know, with this aging
+[00:55:12] population with all the things that we talked about, um, there needs to be new
+[00:55:16] solutions. You just haven't got the young people. You either have to raise
+[00:55:20] immigration and get lots of young people to come in to to to to run the economy,
+[00:55:25] which I think is partly what the Democrats um were trying to do.
+[00:55:29] >> Well, assuming they do, most of them, well, many of them anyway, would argue
+[00:55:35] just uh put a further strain on the economy with entitlement programs and
+[00:55:39] are not necessarily contributing to uh the labor force uh or to productive
+[00:55:44] society. Um
+[00:55:46] >> Well, yeah, we didn't they they they don't necessarily have to be effective.
+[00:55:50] I don't think they've been effective at all. But, you know, that these ideas
+[00:55:53] exist within that bubble. >> Fair enough.
+[00:55:57] So would you what is that? It sounds like
+[00:56:00] you have a very contrarian position on AI. Is that what what is your most
+[00:56:05] contrarian position, do you think? >> Well, they they talk about singularity.
+[00:56:10] Um and singularity, they only talk about one version of singularity. And there
+[00:56:14] was a lot of theoretical work done before AI existed on when what
+[00:56:19] singularity would look like. And one of them is, you know, it'll take
+[00:56:22] over the world and we'll all die and all that kind of stuff. And we hear a lot
+[00:56:25] about that one. But the other versions of singularity is that that AI extends
+[00:56:32] us. It's I call it the the Iron Man model. So it extends for the for the
+[00:56:38] neurologically suited. It extends our thinking, it extends our our
+[00:56:42] productivity. You know, um even if you look if you
+[00:56:46] look at the studies, the essays just coming out of Open AI and Anthropic,
+[00:56:50] they used to have um one human to one every AI agent.
+[00:56:55] Now, um in September, they came out with a report and they'd increased that to
+[00:56:58] one human to six AI agents. Now, if you extrapolate that out, it's a doubling
+[00:57:03] like every four, five, six months. Um so you might have humans that
+[00:57:07] control, you know, 100 agents or 150 agents. But you're still going to need
+[00:57:12] that decision making. You're still going to need a human responsible at the other
+[00:57:17] end of the day, otherwise it's going to be mayhem.
+[00:57:20] And so this is what my prediction is, how they resolve these calls to regulate
+[00:57:26] AI. I don't think there's any way of regulating AI other than putting humans
+[00:57:31] in charge of the AI. Um, and making them responsible for for
+[00:57:36] for what the robots do and and and and so and so forth. Um, so I I
+[00:57:43] I think that that, you know, the I talk to a lot of CEOs and CIOs um about their
+[00:57:51] AI experience in tier one organizations. You know, I I I went to a dinner the
+[00:57:56] other day with there was probably 50. Um, and I talked to them extensively
+[00:58:01] about it. And they're finding employers that used to be good, um, you know, were
+[00:58:06] technically capable and and analytical and that things like that.
+[00:58:11] They were finding some of them were becoming very adapted to AI and
+[00:58:16] massively increasing their productivity, and they were finding others that
+[00:58:19] weren't. And so you may have this kind of internal sorting of human beings that
+[00:58:25] have the kind of neurological perspective to manage lots of AI agents
+[00:58:30] and and and those kind of things and people who who really don't have want to
+[00:58:33] have anything to do with them. Um, and that that kind of evolution is going to
+[00:58:38] be really interesting because I think that kind of singularity is more likely.
+[00:58:42] Like if AI looks like it's going to take over the world, we'll just turn it off.
+[00:58:46] Um, you know, like >> Assuming we can. As as human, we can um
+[00:58:51] you know, uh that the AI still allows us to do that. Uh what was it? Uh Space
+[00:58:58] Odyssey with with with Hell not uh the guy not being able to turn off the the
+[00:59:03] computer. >> Yeah, I I think I think humans are are
+[00:59:06] fairly adaptive, resilient. I I don't see us
+[00:59:10] being dominated by AI. Now, I'm not talking 50 years in the future. Anything
+[00:59:15] might happen 50 years in the future, but certainly I'm as good as anyone I know
+[00:59:19] using AI, and I I can't see it taking over the world.
+[00:59:24] It's it's an adaptive It's like my spectacles. It's it's like anything that
+[00:59:28] It's like motor cars or tractors. It's going to help us become productive. Um
+[00:59:33] it's going to have its [clears throat] downside.
+[00:59:36] Um just just like anything. It'll be issues that come to the fore. I'm not
+[00:59:41] saying it's going to be clean because every revolution is is never clean.
+[00:59:46] But, you know, it it it it it's not as bad as we think.
+[00:59:50] >> What? All right. Well, I like the positivity and the optimism on the AI
+[00:59:55] front, uh a lot better than the negativity and pessimism, although
+[01:00:00] factually based for sure regarding that sovereign debt crisis that you think is
+[01:00:05] creeping up on us. We're wrapping up the year. I'm going to
+[01:00:10] put you in a big position here. What is your biggest prediction for 2027?
+[01:00:18] >> Um well, I think I think we've got a bond crisis coming. And maybe not 27, it
+[01:00:23] might be 28. Um but we we're going to know it it's
+[01:00:27] going to it's going to come to the fore. Um I think there's going to be a crisis
+[01:00:33] between the the executive government and both
+[01:00:38] Congress and Senate. Um you know, if you look if you all the
+[01:00:42] Project 200 2025 people are now in the administration, and they're running
+[01:00:48] things. You know, Russ Vaught, um Paul Winfree, there's there's there's
+[01:00:53] a whole bunch of very committed people who want the executive to um uh have a
+[01:01:01] bigger role in in government than previous presidents have.
+[01:01:06] And all all this USAID is is an expression of that. I reckon there's
+[01:01:10] going to be a a Supreme Court um battle over who gets to make decisions between
+[01:01:17] the executive government and Trump and um and and both houses. Um I think it's
+[01:01:22] going to be an interesting year, but I think it's going to be a struggle in the
+[01:01:25] bond market and it's probably going to that'll that'll probably start leaking
+[01:01:28] into the share market, but you've got that passive buying that'll run for a
+[01:01:33] few years yet. >> Right, but you said that's coming to an
+[01:01:37] end 2031 as the demographics change. >> Yeah. And so when people figure that
+[01:01:43] out, that'll probably happen earlier. >> So are
+[01:01:46] Well, if they're watching the show, they may figure it out. Um are the bond
+[01:01:50] markets and the markets in general factoring in the likelihood of this
+[01:01:55] sovereign sovereign debt crisis? It certainly doesn't seem that way that
+[01:01:59] this is something that the markets are focused on or or even considering.
+[01:02:05] >> Well, I don't think people realize that most of the buying is being done by
+[01:02:10] manufactured synthetic buyers. Like, I don't I honestly don't think that
+[01:02:15] >> But but but you have you have huge hedge funds, you have very sophisticated
+[01:02:19] institutional money. Surely, and you have the hedge funds and
+[01:02:24] uh and institutions that are buying these bonds themselves. I mean, surely
+[01:02:27] they're putting together those pieces and thinking, hey, we're we're the
+[01:02:30] buyers now. China stopped buying. Other countries have stopped buying and surely
+[01:02:35] they're if it's on your radar, it must be on other people's radar. Are we
+[01:02:40] seeing >> I don't think it's on many people's
+[01:02:42] radar. I think you heard it from me. Like, um you know, I've I've got um
+[01:02:46] probably some of the best models of the bond market that exist.
+[01:02:51] And um you know, that you you really have to get in there with a a magnifying
+[01:02:56] glass and and sort through who are all the buyers and who are all the sellers
+[01:03:01] and, you know. It's taken me six months of research to
+[01:03:06] really understand the bond market um in in in its proper form. And um you know,
+[01:03:12] I don't think it's well well understood that the
+[01:03:16] the hedge funds own $1.85 trillion worth of bonds at the moment. And I don't
+[01:03:22] think they they it's well understood that they're leveraged, you know, 20 to
+[01:03:27] 25 to one, and they're borrowing money um to to do it. Like they they, you
+[01:03:33] know, it's literally a a classic fiat economy. They you know, they're printing
+[01:03:37] money and and somebody's they're selling bonds to to themselves almost. It's a
+[01:03:43] It's a frame. >> You don't think Scott Scott Bessent is
+[01:03:46] addressing this, aware of this? Part of the reason why I think he also does not
+[01:03:50] want the Fed to raise rates because it makes servicing that debt all the more
+[01:03:55] expensive. I mean, surely this is something that's on Treasury Secretary
+[01:03:58] Scott Bessent's radar. He knows who's buying the debt.
+[01:04:01] >> Oh, definitely it'd be I I think it's on everyone's radar. Right? And I I
+[01:04:07] >> You mean within the administration? You just said you don't think the market is
+[01:04:11] really looking into it, but you think within the administration there are
+[01:04:14] >> I don't think everyone's taken enough notice of the people who have arrived in
+[01:04:19] Treasury and the Federal Reserve. You know, the Project 2025
+[01:04:25] is a >> Uh-huh.
+[01:04:26] >> revolutionary, radical conservative, well, I wouldn't call it a mandate. I
+[01:04:32] guess it was a mandate with Trump elected, but um and and you've got the
+[01:04:37] architects inside the administration now. And, you know, they talk about
+[01:04:43] emotional things like having the guts to do this, to to to take the radical um
+[01:04:49] reforms that they want to make. Now, they they're either all talk or
+[01:04:54] they're going to do it. And so, you know, Shelton doesn't arrive by
+[01:04:59] accident. Um she's there for a reason. Now, might you I I don't know how you've
+[01:05:05] got this compelling thing happening at the other end of the market. And the
+[01:05:09] compelling thing is that you've got synthetic manufactured buyers and they
+[01:05:13] can't buy forever. And you've got an increasing, increasing
+[01:05:17] percentage of the budget is associated to interest
+[01:05:21] Now, that has to force a hand at some stage. How it forces it, I'm I'm with
+[01:05:27] Paulson. I'm trying to figure it out. I bet he's trying to figure it out. That's
+[01:05:30] why he said it. Paulson wouldn't say something like that unless it was you
+[01:05:36] know, a significant alarm because he's talking about a fire
+[01:05:41] alarm. You got to break the glass and you they they they'll have to be done
+[01:05:44] and there have to be a plan in place. And, you know, as ex-Treasury
+[01:05:48] secretaries talk like that, you know, they've got insider knowledge too that
+[01:05:52] we haven't. Um, you know, that's the way they talk about things, isn't it?
+[01:05:56] >> Right. And and I imagine going into uh 2027
+[01:06:02] with the tension of the House and the Congress not being under Republican
+[01:06:08] control anymore, that's going to create a lot more issues, a lot more discord, a
+[01:06:14] lot less faith in a in a functioning, you know, US government. I mean, we we
+[01:06:19] have I'm sure budget ceilings are going to um be hit and refinancing uh
+[01:06:25] resolutions are not going to be passed. And I imagine that we're going to be
+[01:06:29] hitting a lot of resistance with uh the Democrats controlling the House under
+[01:06:33] this administration, uh which again would only exacerbate the problem and
+[01:06:37] would only exacerbate the the lack of faith in the functioning uh US
+[01:06:42] government and therefore its treasury markets.
+[01:06:45] Um, Okry, given everything that we have discussed here, how are you personally
+[01:06:50] positioning your capital? What are you accumulating? What are you reducing your
+[01:06:54] exposure to? Uh, what are you avoiding altogether?
+[01:06:59] >> Um, I think you've got to give precious metals a run. Um, Bitcoin worries the
+[01:07:04] hell out of me um because of the you know, the quantum computing aspect.
+[01:07:09] Um, I I think um security organizations, Palto, um CrowdStrike, there's a there's
+[01:07:17] a there's a bunch of organizations that are getting the the market ready for uh
+[01:07:24] a higher level of of of security. Um silver, I think silver demand, you know,
+[01:07:32] there's there's eight tons of silver in every in every AI data center.
+[01:07:38] Um you know, I I I think the the the market is is probably going to um fixate
+[01:07:46] on copper and some of the rare earths. So I think, you know, they're they're
+[01:07:51] they're a good bet as well. But I I think we're going back to a material
+[01:07:54] world. Um you know, we're we're living in a material world or was a song like
+[01:08:00] that, wasn't it? >> I know. I'm I'm going to sing Madonna
+[01:08:02] because we are living in a material world and I am a material girl.
+[01:08:05] >> Yeah, yeah, yeah. Yeah, yeah. Well, I think we all become
+[01:08:08] >> Yeah, Madonna in 1980s classic. >> Yeah. Well, I I think we all become
+[01:08:12] material people. And I think the economy has to become material.
+[01:08:17] Like we're we're off with the fairies. We're we're we're really off with the
+[01:08:21] fairies. They they we think we can make a uh an entire economy on paper claims
+[01:08:27] and bidding up house prices and getting in more and more and more personal debt.
+[01:08:33] Eventually, just common sense says it has to come to an end. You know, it'll
+[01:08:38] have a long tail. And that tail is is arriving. It's arriving for the
+[01:08:42] government. It's arriving for corporate bonds. There's the highest level of
+[01:08:46] zombie bonds in the market at the moment as ever existed. You've got uh personal
+[01:08:52] balance sheets. >> What what do you mean by zombie bonds?
+[01:08:54] What do you mean by that? >> Well, bonds that they they they
+[01:08:59] they can barely pay their interest. There's a complicated way of explaining
+[01:09:03] it, but just think of it like that. A percentage of bonds in the market have
+[01:09:08] companies, and they call them zombies because they they they continue, but
+[01:09:11] they only just continue. They have to borrow the interest to pay their debt.
+[01:09:16] Um you know, you've got you you've got >> Uh-huh. And and you said what is the
+[01:09:20] percentage of zombie bonds? >> It's something like 21% at the moment of
+[01:09:25] of the of the bond market. It's it's it's you know, they I was looking at the
+[01:09:31] market capital of companies that were under under under the three metrics of
+[01:09:37] zombie bonds. There's a whole bunch of um academic
+[01:09:40] research on what constitutes a zombie bonds. It goes into three categories.
+[01:09:45] There's some there's some companies, there's about 200 companies in the US
+[01:09:49] market at the moment who are in all three categories as far as the academic
+[01:09:54] work. Um and their their market cap is like
+[01:09:57] $100 billion. Um now, you know, okay, it it
+[01:10:03] it if if that part of the economy, um if if if commercial bonds falls over for
+[01:10:09] about the same so in the same genre, you know, that 2000
+[01:10:14] um 27-28 to 2032 as the demographics are going down as
+[01:10:19] all the other things are happening. Um you know, you you you end up with a
+[01:10:23] kind of a a stacked a stacked crisis. What do they call
+[01:10:28] that? Polycrisis. >> Oh.
+[01:10:30] >> Where you've got you've got a number of crises coming at the same time and you
+[01:10:34] it causes it it creates a need to um reform
+[01:10:39] um the whole system. And so you end up with a new Bretton Woods. You'll end up
+[01:10:42] with a a I guess a reserve dollar system of the of the countries that or let's
+[01:10:48] call them the allies, the the ones that are deemed uh to be inside the wall.
+[01:10:54] Um and so you end up with a kind of balkanization of the world. You'll have,
+[01:10:58] you know, the the US alliance, you'll you'll have the the Chinese alliance and
+[01:11:03] then you'll have um you know, people who are kind of stuck in the middle.
+[01:11:09] >> Craig, you paint a very bleak picture with all of these risks mounting. What
+[01:11:16] would have to happen for you to fundamentally change your macroeconomic
+[01:11:20] outlook? What derails your thesis? What developments would tell you your thesis
+[01:11:25] could be wrong. >> Um
+[01:11:30] I the the only one I I I I kind of count because he's been right so many times is
+[01:11:37] the Musk um you know, unlimited productivity
+[01:11:42] um thing. I think he's wrong, but you know, a lot of people have um uh you
+[01:11:48] know, he's been proven right more than people prove him wrong. So, you know, I
+[01:11:52] I I take him with respect in that sense. Um you know, the the manufacturing comes
+[01:11:57] home, the robots do it, the services start being done by robots as well. The
+[01:12:03] the world becomes wealthy, but I don't know what happens to the debt. I don't
+[01:12:07] know what happens. Yeah, because, you know, debt is a basic a claim on the
+[01:12:11] future. Our future now is well and truly claimed by our previous debt. I don't
+[01:12:17] know how do we have a jubilee like in
+[01:12:20] biblical times or or or how do we get rid of that debt? I don't I don't know.
+[01:12:25] I don't think we can. >> Hm.
+[01:12:27] >> And I think it's good for us. I you know, being resilient, you know, growing
+[01:12:31] your own food, um worrying about your budget, um you know, sticking together
+[01:12:37] with other people in your community. You know, human beings, you know, if you
+[01:12:42] go back through our families a thousand generations, we were resilient people,
+[01:12:46] we were thoughtful people, because that's how we evolved and survived. And
+[01:12:51] you know, I think we've just these these days of paper, the paper assets and
+[01:12:56] paper claims and and the kind of economy we have is I think it's it's affected us
+[01:13:01] mentally. Um and we'll have to go we'll have to go
+[01:13:04] back >> Yeah.
+[01:13:05] >> to to being thoughtful and thrifty and and I think we'll end up with better
+[01:13:10] communities and you know, as long as we don't have a war or do something stupid,
+[01:13:14] um you know, I think people can be happier um with less. Um you know, and
+[01:13:20] I'm not talking about poor people because obviously there'll be people
+[01:13:23] that suffer a lot more than others. >> Mhm.
+[01:13:26] >> Um but you know, the the reality is we've been living beyond our means. And
+[01:13:31] we all know this. Like if I if I if I go and ask a hundred people, do you think
+[01:13:36] the the, you know, outside your your office or mine, um if I say are we
+[01:13:43] living beyond our means? Of course we are. We we we all know that
+[01:13:47] instinctively, intuitively. And so that there has to be a reckoning with that
+[01:13:51] and here comes the reckoning and you know, it's it's I don't think it's all
+[01:13:56] bad. I think I think we become more
+[01:13:58] productive and thoughtful and we build things and you know, we we return to
+[01:14:03] what we were. >> So we have to have an ugly reckoning for
+[01:14:08] a positive reset. Burn it all down for the green sprouts to shoot up and uh
+[01:14:16] have a rebirth, if you will. Um, all right. Well, unless AI comes in
+[01:14:21] and and saves the day as per Elon Musk, or perhaps we'll have a combination of
+[01:14:25] the two. Craig, we're out of time. I'm going to let you have uh the final word,
+[01:14:30] final thought for today.
+[01:14:33] >> Well, I think everybody stop being a doomer. Um, yeah.
+[01:14:39] >> After this interview, stop being a doomer. Come on.
+[01:14:41] >> Well, the thing is we have to we have to grow up.
+[01:14:46] You know, we have to we, you know, the the doomerism where we just we we it's
+[01:14:51] kind of like that five stages of grief, isn't it? That, you know, first you
+[01:14:55] start with denial and then you you try and negotiate with denial and then, you
+[01:15:00] know, then you get angry and and you know, eventually you get to
+[01:15:04] acceptance and, you know, pragmatism. And um I think I think the faster you
+[01:15:11] get to acceptance and pragmatism and looking at the world as it really is
+[01:15:15] rather than how you want it to be or how it was, because that's going to be very
+[01:15:19] difficult for people. People um are expecting, you know, the future to look
+[01:15:24] like the past just extrapolated. Um, and I don't think I don't think
+[01:15:28] that's going to happen. I think we're at one of those pivot points in human
+[01:15:32] history where changes really fast. And um you know, I
+[01:15:37] I I think we just you just embrace it and go with it.
+[01:15:42] >> Yeah, buckle up as Judy Shelton says. It's going to be a a bumpy ride. Uh
+[01:15:47] Craig, for our viewers that want to learn more about you and your work,
+[01:15:50] where can they find you? >> Uh Craig Tindall on Substack and C
+[01:15:54] Tindall on um on on X. Um you know, I I I write essays for fun.
+[01:16:02] Um there's a lot of good ones. >> That the the Trump administration seems
+[01:16:05] to read from time to time. >> It it's amazing. It's amazing who reads
+[01:16:10] my essays. I've got um um you know, over a thousand heartfelt thank you notes for
+[01:16:15] my essays. Um but you know, the general comment is you you you've helped.
+[01:16:22] Yeah, I I what I like to do is is make things simpler for people because the
+[01:16:26] world's so much complex so complex at the moment. And if I can explain the
+[01:16:31] world to people, well, you know, that that that makes me feel good. So that's
+[01:16:34] why I do it. Um >> All right.
+[01:16:36] >> So there's a mountain of essays there. If you want to learn about the world, um
+[01:16:41] join up. >> All right, Craig, thank you. Thank you
+[01:16:45] for uh sharing your insights with us today. Appreciate it.
+[01:16:48] >> Thank you very much. >> And as always, a big thank you to you
+[01:16:53] for watching and for listening. Thank you for spending your time with us. We
+[01:16:57] know that your time is very valuable and we really appreciate you choosing to
+[01:17:01] spend it here. Please subscribe to the channel if you haven't already. And
+[01:17:05] please do share our content and help us grow this community.
+[01:17:10] As always, leave us your feedback. We love your comments. Feel free to praise
+[01:17:14] wine or just opine. We genuinely enjoy reading them. We get a lot of uh
+[01:17:20] questions and suggestions inspiring future interviews and topics, so keep
+[01:17:24] them coming. Thank you very much. And remember, if
+[01:17:26] you would like to learn more about building a precious metal strategy, you
+[01:17:30] can reach out to info at milesfranklin.com.
+[01:17:34] There's a team of specialized advisors and brokers that can guide you. Also
+[01:17:38] check out the website milesfranklin.com. We'll see you soon. Until then, [music]
+[01:17:43] stay safe.
+[01:18:01] [music]
