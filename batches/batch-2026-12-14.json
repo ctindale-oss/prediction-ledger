@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-14T08:07:03+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "473999ded21681c09a815a6ad7fe42cb5788582979a8d290bd248c895b946d72",
+  "entry_count": 23,
+  "total_lines": 268,
+  "active_entries": 257,
+  "prior_sha256": "d179c0fead9b438b7c94eae2f147c3bd7519eaf55d279b0714af6566df9e9652",
+  "new_ids": [
+    "pl-236",
+    "pl-237",
+    "pl-238",
+    "pl-239",
+    "pl-240",
+    "pl-241",
+    "pl-242",
+    "pl-243",
+    "pl-244",
+    "pl-245",
+    "pl-246",
+    "pl-247",
+    "pl-248",
+    "pl-249",
+    "pl-250",
+    "pl-251",
+    "pl-252",
+    "pl-253",
+    "pl-254",
+    "pl-255",
+    "pl-256",
+    "pl-257"
+  ],
+  "resolutions": [
+    {
+      "id": "pl-210",
+      "outcome": 1,
+      "status": "resolved_true",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.01,
+      "direction_result": "right",
+      "magnitude_result": "full (two Supra State essays public in the window)",
+      "timing_result": "right (on time: 8 Dec 2026 17:07 and 17:53 AEDT, about 27-28 hours after the 7 Dec 13:59 AEDT post, inside the 7-day window)",
+      "mechanism_result": "n/a (publication call; no mechanism)"
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "14 Dec 2026 daily intake. Substack since 8 Dec: 'The Role of the Federal Reserve in the De-industrialisation of America' (12 Dec 23:52 UTC, slug -992, a rewritten republication of the 24 Nov essay after the 10 Dec final capital rule), 'The Price of Open Models' (13 Dec 11:45 UTC) and 'The US Treasury’s Day of Reckoning' (13 Dec 12:45 UTC); full paid texts read from the Substack post emails in his Gmail. X since 2131841411117158420: 5 posts (13 Dec), incl. the Treasury essay promo 'I expect a US Treasury crisis in 2027–28.' (folded into pl-236). Full 78 min Miles Franklin interview (5aYJ6jPS51o) read from the caption transcript. RESOLVED pl-210 TRUE (two Supra State essays on 8 Dec, inside the window; magnitude full, timing on time; inferred Brier 0.01). Added pl-236 ('I believe the US Treasury faces a bond crisis in 2027-8.' ... 'My forecast refers to calendar 2027.'; inferred 0.70, pl-231 test, window to 31 Dec 2028, due 31 Jan 2029), pl-242 ('In the next essay, I explain why it forces the US hand on gold.'; inferred 0.90, due 31 Mar 2027), pl-246 (Tajikistan rare earths agreement 'I think will probably announce properly in in December'; inferred 0.70, due 31 Dec 2026), pl-247 (stablecoins 'probably over a trillion' by 2030 vs Bessent's 3.6 trillion 'dreaming'; inferred 0.70, due 31 Jan 2031), all queued to confirm; and unscorable pl-237-241, pl-243-245, pl-248-257. Not logged: interview repeats of pl-231/pl-232/pl-234; 'I'll be publishing that data' (no date; the data came out 13 Dec); 'that supply side crisis is going to last a while' and 'I don't think he's going to achieve that' (commentary); copper-grade and political replies on X (no forecast). Flag: pl-197's trigger has occurred (Board approved the final capital rule 4-3 on 10 Dec 2026 with Warsh as Chair and voting for it; federalreserve.gov statement) but it was not resolved here (resolution date 2027-12-31). pl-221 (due 16 Dec) not resolved; the Treasury essay of 13 Dec falls inside its window. Appended only; first 245 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2026-12-14.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
