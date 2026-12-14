@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-15T08:01:57+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "53c8ddac32bd080d42dcbad6bb67580934291f2a389afa0cdff9ed77b80a6b2d",
+  "entry_count": 1,
+  "total_lines": 269,
+  "active_entries": 258,
+  "prior_sha256": "473999ded21681c09a815a6ad7fe42cb5788582979a8d290bd248c895b946d72",
+  "new_ids": [
+    "pl-258"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "15 Dec 2026 daily intake. Substack: nothing new since 'The US Treasury’s Day of Reckoning' (13 Dec 12:45 UTC). X since 2132129782548795877: 9 posts (13-14 Dec UTC). Added pl-258 (14 Dec reply: 'the fertilizer  shortages will bite those countries ... this time next year it’ll be headlines'; South Sudan, Nigeria, Somalia, Bangladesh; inferred 0.90, window to 31 Dec 2027, due 31 Jan 2028), queued to confirm. Not logged: 'I expect a US Treasury bond crisis in 2027 or 2028.' (13 Dec promo of the Makori interview; repeat of pl-236); the hedge-fund US$533 billion a year and US$57.567 trillion 2027-2050 figures (his calculations, conditional, not forecasts); 'creeping into Ponzi territory' and other replies (commentary). No new interview found beyond the 11 Dec Makori interview already logged. Nothing due today; next due pl-221 on 16 Dec. Appended only; first 268 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2026-12-15.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
