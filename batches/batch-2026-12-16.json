@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-16T07:58:53+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "bd79965dc46233f1ca1164ff7a3a15dbcb260b3cb4b4fb981208c503df597ea9",
+  "entry_count": 1,
+  "total_lines": 270,
+  "active_entries": 258,
+  "prior_sha256": "53c8ddac32bd080d42dcbad6bb67580934291f2a389afa0cdff9ed77b80a6b2d",
+  "new_ids": [],
+  "resolutions": [
+    {
+      "id": "pl-221",
+      "outcome": 1,
+      "status": "resolved_true",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.01,
+      "direction_result": "right",
+      "magnitude_result": "n/a",
+      "timing_result": "right (on time: 13 Dec 2026 23:45 AEDT, about 4.3 days after the 9 Dec 15:50 AEDT post, inside the 7-day window ending 16 Dec AEDT)",
+      "mechanism_result": "n/a (publication call; no mechanism)"
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "16 Dec 2026 daily intake. Substack: nothing new since 'The US Treasury’s Day of Reckoning' (13 Dec 12:45 UTC). X since 2132518620676948236: 4 posts (14-15 Dec UTC): hedge-fund repo and Treasury-buying excerpts from the Treasury essay, a reply ('in a over financialised economy there is no choice') and a quote post on Dario/Sam using fear to herd regulation ('It’s a bait and switch'). None is a checkable forecast; nothing logged. No new interview found. Resolved pl-221 TRUE ('New treasury essay out in the next few days'; Treasury essay published 13 Dec, inside the window; inferred 0.90, Brier 0.01). Appended only; first 269 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2026-12-16.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
