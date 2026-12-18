@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-19T08:41:17+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "6fb7c78d5b525ae089adf770ac8dee4d296952905e6504b0d4d8858bb37558d7",
+  "entry_count": 1,
+  "total_lines": 272,
+  "active_entries": 259,
+  "prior_sha256": "7eb43fa3a8d9b5156cace81b31bb02329551ad2496462f8098733744089565e6",
+  "new_ids": [],
+  "resolutions": [
+    {
+      "id": "pl-242",
+      "outcome": 0,
+      "status": "resolved_false",
+      "probability": 0.9,
+      "probability_set": "inferred",
+      "brier": 0.81,
+      "direction_result": "wrong",
+      "magnitude_result": "n/a",
+      "timing_result": "n/a (no deadline was stated, so timing is recorded but not scored as wrong; the next essay appeared on 18 Dec 2026)",
+      "mechanism_result": "n/a (publication call; no mechanism)"
+    }
+  ],
+  "still_unresolved_due": [],
+  "note": "19 Dec 2026 follow-up. Resolved pl-242 FALSE: the next long-form essay after the Treasury essay is 'To Live, by Leave of China' (18 Dec), which does not explain why the bond-buyer problem forces the US hand on gold. Inferred 0.90, Brier 0.81. Appended only.",
+  "ots_file": "batches/ledger-2026-12-19b.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
