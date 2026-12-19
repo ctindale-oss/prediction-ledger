@@ -24,5 +24,6 @@
   "still_unresolved_due": [],
   "note": "19 Dec 2026 follow-up. Resolved pl-242 FALSE: the next long-form essay after the Treasury essay is 'To Live, by Leave of China' (18 Dec), which does not explain why the bond-buyer problem forces the US hand on gold. Inferred 0.90, Brier 0.81. Appended only.",
   "ots_file": "batches/ledger-2026-12-19b.jsonl.ots (text copy: .ots.b64)",
-  "bitcoin_attestation": "pending"
+  "bitcoin_attestation": "confirmed in Bitcoin blocks 980715 / 980754"
 }
+
