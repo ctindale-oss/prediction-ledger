@@ -18,6 +18,5 @@
   "still_unresolved_due": [],
   "note": "20 Dec 2026 daily intake. Substack: nothing new since 'To Live, by Leave of China' (18 Dec 11:45 UTC). X since 2134038494276428173 / 18 Dec 18:00 UTC: 9 posts through 2134274329110299099 (19 Dec 13:07 UTC; COVID/ivermectin commentary, Anthropic agent-controls summary, Treasury arithmetic example, Fitz reply, AI-accountability reply); none is a checkable forecast. Interview backfilled: Kontrarian Korner #177 with Grant Williams & Craig Tindale (hosted by Ben Kelleran, published 16 Dec 2026 12:00 UTC; full transcript archived at src/kontrarian-korner-177-2026-12-16-transcript.txt). Added pl-260..pl-265: pl-260 (scorable, inferred 0.70, queued in inferred-to-confirm.csv, due 2032-03-31: US passive equity investment regime reversing in 2030 or 2031) and 5 unscorable calls (pl-261 Fed-tightening recession, pl-262 Australian 85+ demographics/asset selling, pl-263 Australian immigration/housing collapse, pl-264 intergenerational wealth redistribution, pl-265 China overcapacity/great reckoning). No calls due on or before 20 Dec 2026 (next due: pl-002, pl-047, pl-246 on 31 Dec 2026). Appended only; first 272 lines still hash to prior_sha256.",
   "ots_file": "batches/ledger-2026-12-20.jsonl.ots (text copy: .ots.b64)",
-  "bitcoin_attestation": "pending"
+  "bitcoin_attestation": "confirmed in Bitcoin blocks 980846 / 980847"
 }
-

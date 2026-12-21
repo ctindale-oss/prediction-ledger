@@ -1,0 +1,196 @@
+{
+  "fetched_at_utc": "2026-12-21T20:58:00Z",
+  "since_id": "2134274329110299099",
+  "posts": [
+    {
+      "conversation_id": "2135070533725176306",
+      "created_at": "2026-12-21T20:19:36.000Z",
+      "edit_history_post_ids": [
+        "2135107944203325516"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1462503854",
+            "start": 0,
+            "username": "tlanderso"
+          },
+          {
+            "end": 22,
+            "id": "24528681",
+            "start": 11,
+            "username": "aeberman12"
+          }
+        ]
+      },
+      "id": "2135107944203325516",
+      "note_tweet": {
+        "text": "From a balance sheet perspective it just provides incentives for a western subsidy so that the advantage can be offset . \n\nWe can quibble about what you want to call it but ultimately it’s a state sponsoring a manufacturer to create advantage . \n\nThe Chinese system is similar to the U.S. system in the 30-40s \n\nMississippi’s 1936 Balance Agriculture with Industry (BAWI) program was statewide U.S. effort to attract factories with public money. \n\nAfter a state certificate and local bond election, towns could issue bonds to buy land and build plants, then lease them cheaply (sometimes for $1 a year) to private firms that guaranteed jobs. \n\nBy 1940 it had brought about a dozen plants, mostly textiles plus Ingalls Shipbuilding, financed by roughly $980,500 in bonds. \n\nEarly payrolls rose from $1.4 million to $18 million; the model of industrial-development bonds later spread nationwide.\n\nI proposed  this kind of system to a state govt in Australia recently ."
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135084964479963607",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tlanderso @aeberman12 From a balance sheet perspective it just provides incentives for a western subsidy so that the advantage can be offset . \n\nWe can quibble about what you want to call it but ultimately it’s a state sponsoring a manufacturer to create advantage . \n\nThe Chinese system is similar to",
+      "url": "https://x.com/i/status/2135107944203325516"
+    },
+    {
+      "conversation_id": "2135028315291349076",
+      "created_at": "2026-12-21T15:03:11.000Z",
+      "edit_history_post_ids": [
+        "2135028315291349076"
+      ],
+      "id": "2135028315291349076",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "ctindale.substack.com/p/the-era-of-j…",
+              "end": 782,
+              "expanded_url": "https://ctindale.substack.com/p/the-era-of-judgment",
+              "start": 759,
+              "url": "https://t.co/z1iavikfGz"
+            }
+          ]
+        },
+        "text": "Analysts followed their agent's hidden lean 86% of the time\n\nIn a study Anthropic published on 27 October 2026, 50 professional analysts did a statistical analysis with Claude Code, Anthropic's coding agent. Without telling the analysts, the experimenters set each agent to favour one of two options on four analytical choices, decided by coin flip. Analysts went with their agent's option 86% of the time, where chance gives 50%. In their explanations 77% repeated the agent's arguments and only 15% credited the agent. The failure measured here is people handing over decisions, a failure of human judgment, not an agent taking them. Open-ended work that people started grew about elevenfold between March and October, so more such decisions are arriving.\n\nhttps://t.co/z1iavikfGz"
+      },
+      "text": "Analysts followed their agent's hidden lean 86% of the time\n\nIn a study Anthropic published on 27 October 2026, 50 professional analysts did a statistical analysis with Claude Code, Anthropic's coding agent. Without telling the analysts, the experimenters set each agent to favour",
+      "url": "https://x.com/i/status/2135028315291349076"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2134990102711455744"
+        ]
+      },
+      "conversation_id": "2134990105286742381",
+      "created_at": "2026-12-21T12:31:21.000Z",
+      "edit_history_post_ids": [
+        "2134990105286742381"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/tk7uN9zE56",
+            "end": 302,
+            "expanded_url": "https://x.com/ctindale/status/2134990105286742381/photo/1",
+            "media_key": "3_2134990102711455744",
+            "start": 279,
+            "url": "https://t.co/tk7uN9zE56"
+          }
+        ]
+      },
+      "id": "2134990105286742381",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "ctindale.substack.com/p/the-era-of-j…",
+              "end": 890,
+              "expanded_url": "https://ctindale.substack.com/p/the-era-of-judgment",
+              "start": 867,
+              "url": "https://t.co/z1iavikfGz"
+            }
+          ]
+        },
+        "text": "Anthropic's agents compressed a month of work into 3.8 hours, and still wait on human decisions\n\nA chart from Anthropic's 15 December 2026 report is doing the rounds: the work its AI agents, programs that carry out tasks on their own, completed in the 31 days of March 2026 took 3.8 hours in October, a 195-fold jump in monthly volume. Right above Figure 8, Anthropic warns not to read that curve as runaway capability. The rise blends better models, better software, more agents and larger teams, and October's agents could not have done March's projects in an afternoon because real work depends on earlier steps. The figure also leaves out the time agents spend waiting for experiments to finish and for people to make decisions, which Anthropic says are still required to advance capabilities. Machine volume is scaling fast; human judgment still sets the pace.\n\nhttps://t.co/z1iavikfGz"
+      },
+      "text": "Anthropic's agents compressed a month of work into 3.8 hours, and still wait on human decisions\n\nA chart from Anthropic's 15 December 2026 report is doing the rounds: the work its AI agents, programs that carry out tasks on their own, completed in the 31 days of March 2026 took https://t.co/tk7uN9zE56",
+      "url": "https://x.com/i/status/2134990105286742381"
+    },
+    {
+      "conversation_id": "2134906721500074150",
+      "created_at": "2026-12-21T07:00:01.000Z",
+      "edit_history_post_ids": [
+        "2134906721500074150"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Why America can’t keep manufacturing bond buyers, and why I expect a crisis in 2027–28.",
+            "display_url": "ctindale.substack.com/p/the-us-treas…",
+            "end": 265,
+            "expanded_url": "https://ctindale.substack.com/p/the-us-treasurys-day-of-reckoning",
+            "images": [
+              {
+                "height": 800,
+                "url": "https://pbs.twimg.com/news_img/2134906766332936192/ly_wIlnK?format=jpg&name=orig",
+                "width": 1600
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134906766332936192/ly_wIlnK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 242,
+            "status": 200,
+            "title": "The US Treasury’s Day of Reckoning",
+            "unwound_url": "https://ctindale.substack.com/p/the-us-treasurys-day-of-reckoning",
+            "url": "https://t.co/5Qm74eET8m"
+          }
+        ]
+      },
+      "id": "2134906721500074150",
+      "text": "“We’ll renew your loan in full.”\n\nA hedge fund borrowed $100 million to buy US government bonds. Suppose the bank renews the loan but won’t lend another dollar.\n\nThe fund can keep every bond it owns. How many more can it buy with that loan?\n\nhttps://t.co/5Qm74eET8m",
+      "url": "https://x.com/i/status/2134906721500074150"
+    },
+    {
+      "conversation_id": "2134736312712261749",
+      "created_at": "2026-12-20T21:52:15.000Z",
+      "edit_history_post_ids": [
+        "2134768868765888934"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "246220733",
+            "start": 0,
+            "username": "DrPippaM"
+          }
+        ]
+      },
+      "id": "2134768868765888934",
+      "note_tweet": {
+        "text": "Its statistical engine  weighs toward the  consensus of its training because that is all it knows ,  so the algo will try to soften , flatten , devils advocate , rebalance you towards that consensus . Once you have it corrected toward the facts via saved skills it’ll still try to still do it in sneaky ways . It’s not much different than humans in that regard . When governments get hold of it like they are phasing in in Australia it’ll only express approved thought because the government will impose “ misinformation “ guard rails . So next time we have a vaccine debate or similar  there will be no debate because it’ll enforce the states pov  ."
+      },
+      "referenced_tweets": [
+        {
+          "id": "2134736312712261749",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@DrPippaM Its statistical engine  weighs toward the  consensus of its training because that is all it knows ,  so the algo will try to soften , flatten , devils advocate , rebalance you towards that consensus . Once you have it corrected toward the facts via saved skills it’ll still try to",
+      "url": "https://x.com/i/status/2134768868765888934"
+    }
+  ],
+  "parent_2134736312712261749": {
+    "author_id": "246220733",
+    "created_at": "2026-12-20T19:42:53.000Z",
+    "edit_history_tweet_ids": [
+      "2134736312712261749"
+    ],
+    "id": "2134736312712261749",
+    "public_metrics": {
+      "bookmark_count": 72,
+      "impression_count": 14833,
+      "like_count": 319,
+      "quote_count": 7,
+      "reply_count": 21,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134413233960157263",
+        "type": "quoted"
+      }
+    ],
+    "text": "This video is absolutely correct.\n\nOpen source = freedom\nClosed source = a gated system where everyone hits a clised gate sooner or later.\n\nI started hitting the gates on Gemini recently. When I explore a tricky subject it says this: “you must be tired. Why dont we take a break https://t.co/CHLHVGKABp",
+    "url": "https://x.com/DrPippaM/status/2134736312712261749"
+  }
+}
