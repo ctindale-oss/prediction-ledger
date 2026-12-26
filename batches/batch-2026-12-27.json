@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-27T08:10:00+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "ad307d6a47c7c90cb1484c071a2ed20d8c89dc52103e51ff5dc43acf88025a46",
+  "entry_count": 2,
+  "total_lines": 288,
+  "active_entries": 275,
+  "prior_sha256": "4351347614839e5341ff4c479f5142869f178457f694f74994bbf003bc64645e",
+  "new_ids": [
+    "pl-274",
+    "pl-275"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [],
+  "note": "27 Dec 2026 daily intake (26 Dec run found nothing new). Substack: nothing new since 'HM Treasury Must Repay £778 Billion' (22 Dec). Interviews: none found. X since 2136261566966251622: 5 posts through 2136923361863417954 (26 Dec 20:33 UTC). Added 2 unscorable calls: pl-274 (reply to @JonnyCapitalist: Chinese production and western consumption 'either one falls and so does the other') and pl-275 (reply to @zhujihui775: rivalry is 'a human cycle that ultimately gets resolved by force'). Not logged: October 2026 Treasury buyback offer-to-accept data (descriptive, past), gender-debate reply, follow-up rivalry reply. No calls due on or before 27 Dec 2026 (next due: pl-002, pl-047, pl-246 on 31 Dec 2026). Appended only; first 286 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2026-12-27.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
