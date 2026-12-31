@@ -1,0 +1,22 @@
+{
+  "created_at": "2027-01-01T08:11:46+11:00",
+  "file": "ledger.jsonl",
+  "sha256": "d31d6a5d37b55fb74a0bba91c32b10bdb5d7ae660dfd49f3162430430b1f4356",
+  "entry_count": 1,
+  "total_lines": 307,
+  "active_entries": 290,
+  "prior_sha256": "b6534e512767733591a25ecfabe54283167243678be140c8b486233a48a7a3fa",
+  "new_ids": [],
+  "corrections": [
+    "pl-002"
+  ],
+  "resolutions": [],
+  "still_unresolved_due": [
+    "pl-002",
+    "pl-047",
+    "pl-246"
+  ],
+  "note": "1 Jan 2027 correction. pl-002 reopened because the morning resolution was premature: 2026 had not ended in Panama (UTC-5). Outcome and resolution results removed; it no longer counts in scores. Resolve in the 2 Jan 2027 run. Morning batch snapshot batches/ledger-2027-01-01.jsonl and its proof are unchanged. First 306 lines still hash to prior_sha256.",
+  "ots_file": "batches/ledger-2027-01-01-correction.jsonl.ots (text copy: .ots.b64)",
+  "bitcoin_attestation": "pending"
+}
