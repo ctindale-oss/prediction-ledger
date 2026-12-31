@@ -432,3 +432,8 @@ Appended only. Prior SHA-256 `9d4e1202fd274516b291ed2099d57b4f9e7b73ff17b0239ad1
 - pl-012 resolved TRUE (superseding line). World Bank Pink Sheet fertilizer index (Nov 2026 workbook): Jan-Jun 2026 = 136.1, 145.0, 183.0, 208.7, 199.7, 156.1; H1 average 171.4, +22.0% on the Jan-Feb baseline (+18.2% on February alone, +25.9% on January alone), so >=15% on any reading. Direction right, timing right, magnitude close (just above his 15-20% band on the Jan-Feb baseline), mechanism his reason (Hormuz leg). Inferred 0.70, Brier 0.09.
 - pl-058 stays past due and unresolved: no published full delivered-cost model found; absence from the archive check is not proof it was never published.
 - Next dated open calls: pl-169 on 25 Nov 2026, pl-071 on 30 Nov 2026.
+
+## Correction — 1 January 2027 — notes for the next daily intake
+- pl-002 (Panama Canal, calendar 2026) is open again and must be resolved in the 2 January 2027 daily intake, under its frozen criterion and planned source. The 1 January 2027 morning resolution as false was premature because 2026 had not ended in Panama (UTC-5); 2026 ends there at 16:00 AEDT on 1 January 2027. The correcting line supersedes the premature resolution, and pl-002 does not count in scores while open.
+- General rule: do not resolve a call as false before its window ends in the local time where the event occurs. Assumptions about typical advance notice do not shorten a frozen resolution window.
+- Correction batch: batches/batch-2027-01-01-correction.json; github part: github-parts/ledger-75.jsonl (next part is ledger-76.jsonl). Latest scorecard generator: work/scorecard_2027-01-01-correction.py.
