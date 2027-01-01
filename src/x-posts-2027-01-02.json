@@ -1,0 +1,402 @@
+{
+  "data": [
+    {
+      "author_id": "18230195",
+      "conversation_id": "2139029294219165956",
+      "created_at": "2027-01-01T16:01:42.000Z",
+      "edit_history_tweet_ids": [
+        "2139029305875206165"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Bank counted on an export recovery while its own policy weakened the firms Britain needed to win back the trade.",
+            "display_url": "ctindale.substack.com/p/the-long-tai…",
+            "end": 235,
+            "expanded_url": "https://ctindale.substack.com/p/the-long-tail-of-the-bank-of-englands?utm_source=x&utm_medium=social&utm_campaign=boe_holidays&utm_content=note5",
+            "images": [
+              {
+                "height": 800,
+                "url": "https://pbs.twimg.com/news_img/2139029307737378817/80yOpImk?format=jpg&name=orig",
+                "width": 1600
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139029307737378817/80yOpImk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 212,
+            "status": 200,
+            "title": "The Long Tail of the Bank of England’s Cheap Money",
+            "unwound_url": "https://ctindale.substack.com/p/the-long-tail-of-the-bank-of-englands?utm_source=x&utm_medium=social&utm_campaign=boe_holidays&utm_content=note5",
+            "url": "https://t.co/LO7czInsCi"
+          }
+        ]
+      },
+      "id": "2139029305875206165",
+      "in_reply_to_user_id": "18230195",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2139029301102059738",
+          "type": "replied_to"
+        }
+      ],
+      "text": "4/4 Bank of England economists found that more mortgage credit raised house prices. Across English regions they could detect no rise in the share of households owning a home. The full essay examines who gained.\n\nhttps://t.co/LO7czInsCi",
+      "url": "https://x.com/ctindale/status/2139029305875206165"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2139029294219165956",
+      "created_at": "2027-01-01T16:01:41.000Z",
+      "edit_history_tweet_ids": [
+        "2139029301102059738"
+      ],
+      "id": "2139029301102059738",
+      "in_reply_to_user_id": "18230195",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2139029297687875887",
+          "type": "replied_to"
+        }
+      ],
+      "text": "3/4 When a rented house rises in value, the landlord gets the gain. His tenant’s children can spend years saving for a deposit that keeps getting larger. When a bank offers to lend them more, it may be doing the same for every other bidder.",
+      "url": "https://x.com/ctindale/status/2139029301102059738"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2139029294219165956",
+      "created_at": "2027-01-01T16:01:40.000Z",
+      "edit_history_tweet_ids": [
+        "2139029297687875887"
+      ],
+      "id": "2139029297687875887",
+      "in_reply_to_user_id": "18230195",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2139029294219165956",
+          "type": "replied_to"
+        }
+      ],
+      "text": "2/4 Among 25 to 39-year-olds in Great Britain whose parents rented, homeownership fell from 40% in 2009 to 22% in 2019. Among the children of homeowners it fell from 60% to 51%. The gap widened from 20 to 29 percentage points.",
+      "url": "https://x.com/ctindale/status/2139029297687875887"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2139029294219165956",
+      "created_at": "2027-01-01T16:01:39.000Z",
+      "edit_history_tweet_ids": [
+        "2139029294219165956"
+      ],
+      "id": "2139029294219165956",
+      "lang": "en",
+      "text": "1/4 The Bank of England relied on rising house prices to encourage owners to spend. The children of tenants had to buy their first home at the prices that made the owners feel richer.",
+      "url": "https://x.com/ctindale/status/2139029294219165956"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2138983807646601380",
+      "created_at": "2027-01-01T13:00:54.000Z",
+      "edit_history_tweet_ids": [
+        "2138983807646601380"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The West depends on acid it let China make. China needs buyers for its acid and copper concentrate for its smelters. Chile can provide both.",
+            "display_url": "ctindale.substack.com/p/the-acid-und…",
+            "end": 274,
+            "expanded_url": "https://ctindale.substack.com/p/the-acid-under-the-metal-b92",
+            "images": [
+              {
+                "height": 800,
+                "url": "https://pbs.twimg.com/news_img/2138621425250410496/Rp0SuZOB?format=jpg&name=orig",
+                "width": 1600
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138621425250410496/Rp0SuZOB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 251,
+            "status": 200,
+            "title": "The Acid Under the Metal",
+            "unwound_url": "https://ctindale.substack.com/p/the-acid-under-the-metal-b92",
+            "url": "https://t.co/m2yHD3OIZH"
+          }
+        ]
+      },
+      "id": "2138983807646601380",
+      "lang": "en",
+      "text": "President Trump’s 15% US tariff on imported copper cathodes starts today. It leaves out copper concentrate.\n\nWhere Chile’s concentrate is smelted determines where the sulphuric acid is made.\n\nPaid readers can see why Chile might subsidise a smelter.\n\nhttps://t.co/m2yHD3OIZH",
+      "url": "https://x.com/ctindale/status/2138983807646601380"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2138901478647730240",
+      "created_at": "2027-01-01T07:33:46.000Z",
+      "edit_history_tweet_ids": [
+        "2138901478647730240"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/markjcarney/st…",
+            "end": 181,
+            "expanded_url": "https://twitter.com/markjcarney/status/2138772111787225355",
+            "start": 158,
+            "url": "https://t.co/XweaqDtlO2"
+          }
+        ]
+      },
+      "id": "2138901478647730240",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2138772111787225355",
+          "type": "quoted"
+        }
+      ],
+      "text": "Old enough to remember elbows up . \n\nThis feels more elbows down . It takes a lot of time to bring an industry down if it’s lost and 2 years is a long time . https://t.co/XweaqDtlO2",
+      "url": "https://x.com/ctindale/status/2138901478647730240"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2138890867368964405",
+      "created_at": "2027-01-01T06:51:36.000Z",
+      "edit_history_tweet_ids": [
+        "2138890867368964405"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "1347376976869289989",
+            "start": 3,
+            "username": "todd_hannigan"
+          }
+        ]
+      },
+      "id": "2138890867368964405",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2138768482888212520",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @todd_hannigan: The robotics bottleneck people are watching is rare earths and permanent magnets\n\nThe one that most are underestimating…",
+      "url": "https://x.com/ctindale/status/2138890867368964405"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2138773562647285760"
+        ]
+      },
+      "author_id": "18230195",
+      "conversation_id": "2138773565256221172",
+      "created_at": "2026-12-31T23:05:29.000Z",
+      "edit_history_tweet_ids": [
+        "2138773565256221172"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/iBA8m9HtbS",
+            "end": 302,
+            "expanded_url": "https://x.com/ctindale/status/2138773565256221172/photo/1",
+            "media_key": "3_2138773562647285760",
+            "start": 279,
+            "url": "https://t.co/iBA8m9HtbS"
+          }
+        ]
+      },
+      "id": "2138773565256221172",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "ctindale.substack.com/p/the-silver-t…",
+              "end": 680,
+              "expanded_url": "https://ctindale.substack.com/p/the-silver-turnstile-illusion-tracking",
+              "start": 657,
+              "url": "https://t.co/2WnJFQk3Ox"
+            }
+          ]
+        },
+        "text": "In the 1960s the US Treasury sold silver at a fixed $1.29 an ounce to hold the price down and stop people melting legal-tender coins. Its stock fell from 1,691 million ounces in 1962 to 1,558 in 1963, 1,208 in 1964, 794 in 1965, 592 in 1966 and 348 by the end of 1967. That year the $1.29 sales stopped, and the New York price promptly set a record. Today the Treasury holds about 23 million ounces, still carried on its books at $1.29 an ounce. That is half of one year's world deficit, and the United States relies on imports for 77% of the silver it uses. The country that held two billion ounces has lost the stock it once used to hold the price down.\n\nhttps://t.co/2WnJFQk3Ox"
+      },
+      "text": "In the 1960s the US Treasury sold silver at a fixed $1.29 an ounce to hold the price down and stop people melting legal-tender coins. Its stock fell from 1,691 million ounces in 1962 to 1,558 in 1963, 1,208 in 1964, 794 in 1965, 592 in 1966 and 348 by the end of 1967. That year https://t.co/iBA8m9HtbS",
+      "url": "https://x.com/ctindale/status/2138773565256221172"
+    },
+    {
+      "author_id": "18230195",
+      "conversation_id": "2138757960314888651",
+      "created_at": "2026-12-31T22:03:28.000Z",
+      "edit_history_tweet_ids": [
+        "2138757960314888651"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/spacexsi/statu…",
+            "end": 87,
+            "expanded_url": "https://twitter.com/spacexsi/status/2138737888007487986",
+            "start": 64,
+            "url": "https://t.co/dwAAGsyxI1"
+          }
+        ]
+      },
+      "id": "2138757960314888651",
+      "lang": "en",
+      "referenced_tweets": [
+        {
+          "id": "2138737888007487986",
+          "type": "quoted"
+        }
+      ],
+      "text": "Grok is back - Elons is probably hard to beat over the long run https://t.co/dwAAGsyxI1",
+      "url": "https://x.com/ctindale/status/2138757960314888651"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "18230195",
+        "conversation_id": "2139029294219165956",
+        "created_at": "2027-01-01T16:01:41.000Z",
+        "edit_history_tweet_ids": [
+          "2139029301102059738"
+        ],
+        "id": "2139029301102059738",
+        "in_reply_to_user_id": "18230195",
+        "lang": "en",
+        "referenced_tweets": [
+          {
+            "id": "2139029297687875887",
+            "type": "replied_to"
+          }
+        ],
+        "text": "3/4 When a rented house rises in value, the landlord gets the gain. His tenant’s children can spend years saving for a deposit that keeps getting larger. When a bank offers to lend them more, it may be doing the same for every other bidder."
+      },
+      {
+        "author_id": "18230195",
+        "conversation_id": "2139029294219165956",
+        "created_at": "2027-01-01T16:01:40.000Z",
+        "edit_history_tweet_ids": [
+          "2139029297687875887"
+        ],
+        "id": "2139029297687875887",
+        "in_reply_to_user_id": "18230195",
+        "lang": "en",
+        "referenced_tweets": [
+          {
+            "id": "2139029294219165956",
+            "type": "replied_to"
+          }
+        ],
+        "text": "2/4 Among 25 to 39-year-olds in Great Britain whose parents rented, homeownership fell from 40% in 2009 to 22% in 2019. Among the children of homeowners it fell from 60% to 51%. The gap widened from 20 to 29 percentage points."
+      },
+      {
+        "author_id": "18230195",
+        "conversation_id": "2139029294219165956",
+        "created_at": "2027-01-01T16:01:39.000Z",
+        "edit_history_tweet_ids": [
+          "2139029294219165956"
+        ],
+        "id": "2139029294219165956",
+        "lang": "en",
+        "text": "1/4 The Bank of England relied on rising house prices to encourage owners to spend. The children of tenants had to buy their first home at the prices that made the owners feel richer."
+      },
+      {
+        "author_id": "192272849",
+        "conversation_id": "2138772111787225355",
+        "created_at": "2026-12-31T22:59:42.000Z",
+        "edit_history_tweet_ids": [
+          "2138772111787225355"
+        ],
+        "id": "2138772111787225355",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement (CUSMA). If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States. At a time of intensifying global competition for our businesses and ongoing affordability challenges for our families, the United States should be working together with its allies, not taking actions that undermine our shared interests.\n\nRegrettably, the United States tariff actions are based on erroneous facts. Canada does not have a US$90 billion surplus with the United States. In fact, the United States has a CA$56 billion manufactured goods surplus with Canada. In addition, Canada is an essential supplier of energy to the United States.\n\nCanada is the number one customer in the world for U.S. automobiles, buying more cars and trucks than Germany, Japan, the United Kingdom, France, South Korea, Australia, and Mexico combined. These tariffs will disrupt supply chains, increase costs, and undermine competitiveness, ultimately hurting U.S. manufacturers, suppliers, workers, and families. Canada stands firmly behind its auto workers and will continue to build and protect a strong, competitive, and resilient automotive sector.\n\nThis announcement comes despite the prospect of a new, mutually beneficial trade agreement, as Canada has proposed on multiple occasions. The Government of Canada has remained patient, persistent, and constructive throughout this process, focused on reaching an agreement that strengthens our shared competitiveness and benefits Canadian workers, farmers, businesses, and families.\n\nCanada is carefully reviewing these new U.S. tariffs and, if they are implemented, we will not hesitate to take appropriate actions to protect Canadian workers and businesses.\n\nOur primary focus will remain on building our strength at home and diversifying our partnerships abroad. This plan is working. Canada has created over 250,000 private-sector jobs since the beginning of last year – well above the rate in the U.S. – while our unemployment has fallen to its lowest level in two years. Foreign direct investment in Canada is at its highest level in two decades, running at twice the rate of the U.S. Canada is well ahead of schedule on our goal to double non-U.S. exports by 2035, with exports to non-U.S. countries at their highest level in over 40 years. Over the past year and a half, Canada has concluded a series of new trade agreements, which will secure free trade access to over 3 billion consumers outside of the United States.\n\nCanada is stronger, more united, determined, and ambitious today than when U.S. trade actions began almost two years ago. And we are just getting started."
+        },
+        "text": "Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement (CUSMA). If implemented, these"
+      },
+      {
+        "author_id": "1347376976869289989",
+        "conversation_id": "2138768482888212520",
+        "created_at": "2026-12-31T22:45:17.000Z",
+        "edit_history_tweet_ids": [
+          "2138768482888212520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/todd_hannigan/…",
+              "end": 155,
+              "expanded_url": "https://twitter.com/todd_hannigan/status/2138766789328908448",
+              "start": 132,
+              "url": "https://t.co/5KnzWCm7Rr"
+            }
+          ]
+        },
+        "id": "2138768482888212520",
+        "lang": "en",
+        "referenced_tweets": [
+          {
+            "id": "2138766789328908448",
+            "type": "quoted"
+          }
+        ],
+        "text": "The robotics bottleneck people are watching is rare earths and permanent magnets\n\nThe one that most are underestimating is titanium https://t.co/5KnzWCm7Rr"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2138734617033060353"
+          ]
+        },
+        "author_id": "1661523610111193088",
+        "conversation_id": "2138737888007487986",
+        "created_at": "2026-12-31T20:43:42.000Z",
+        "edit_history_tweet_ids": [
+          "2138737888007487986"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bLqXJYMtf9",
+              "end": 267,
+              "expanded_url": "https://x.com/SpaceXSI/status/2138737888007487986/photo/1",
+              "media_key": "3_2138734617033060353",
+              "start": 244,
+              "url": "https://t.co/bLqXJYMtf9"
+            }
+          ]
+        },
+        "id": "2138737888007487986",
+        "lang": "en",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9"
+      }
+    ],
+    "users": [
+      {
+        "id": "18230195",
+        "name": "Craig Tindale",
+        "username": "ctindale"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2139029305875206165",
+    "next_token": "b26v89c19zqg8o3juzryhhooubns4qbyyg0xmrfn4im4d",
+    "oldest_id": "2138757960314888651",
+    "result_count": 9
+  }
+}
